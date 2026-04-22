@@ -1,0 +1,2150 @@
+31-Oct-2023 22:52:19.332 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextInitialized()
+31-Oct-2023 22:52:19.332 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextInitialized()
+31-Oct-2023 22:52:19.335 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: attributeAdded('StockTicker', 'async.Stockticker@6e16b8b5')
+31-Oct-2023 22:53:35.722 SEVERE [http-nio-8080-exec-6] org.apache.catalina.core.StandardWrapperValve.invoke Servlet.service() for servlet [jsp] in context with path [/projectLogin] threw exception [Unable to compile class for JSP: 
+
+An error occurred at line: [22] in the jsp file: [/validasi.jsp]
+The method getAttribute(String) in the type HttpSession is not applicable for the arguments (String, String)
+19:             if ((userId!=null)&&(userId.equalsIgnoreCase("ADMIN"))&&(password!=null)&&(password.equalsIgnoreCase("ADMIN"))){
+20:                 java.text.SimpleDateFormat waktu = new java.text.SimpleDateFormat("HH:mm:ss dd-MM-yyyy");
+21:                 java.util.Date waktuLogin = new java.util.Date();
+22:                 session.getAttribute("userLogin","Administrasi");
+23:                 session.getAttribute("waktuLogin",waktu.format(waktuLogin));
+24:                 session.setMaxInactiveInterval(20);
+25:                 cookie=new Cookie("nama","Administrator");
+
+
+An error occurred at line: [23] in the jsp file: [/validasi.jsp]
+The method getAttribute(String) in the type HttpSession is not applicable for the arguments (String, String)
+20:                 java.text.SimpleDateFormat waktu = new java.text.SimpleDateFormat("HH:mm:ss dd-MM-yyyy");
+21:                 java.util.Date waktuLogin = new java.util.Date();
+22:                 session.getAttribute("userLogin","Administrasi");
+23:                 session.getAttribute("waktuLogin",waktu.format(waktuLogin));
+24:                 session.setMaxInactiveInterval(20);
+25:                 cookie=new Cookie("nama","Administrator");
+26:                 cookie.setMaxAge(15);
+
+
+An error occurred at line: [25] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved to a variable
+22:                 session.getAttribute("userLogin","Administrasi");
+23:                 session.getAttribute("waktuLogin",waktu.format(waktuLogin));
+24:                 session.setMaxInactiveInterval(20);
+25:                 cookie=new Cookie("nama","Administrator");
+26:                 cookie.setMaxAge(15);
+27:                 response.addCookie(cookie);
+28:                 cookie=new Cookie("waktuLogin",waktu.format(waktuLogin));
+
+
+An error occurred at line: [26] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved
+23:                 session.getAttribute("waktuLogin",waktu.format(waktuLogin));
+24:                 session.setMaxInactiveInterval(20);
+25:                 cookie=new Cookie("nama","Administrator");
+26:                 cookie.setMaxAge(15);
+27:                 response.addCookie(cookie);
+28:                 cookie=new Cookie("waktuLogin",waktu.format(waktuLogin));
+29:                 cookie.setMaxAge(20);
+
+
+An error occurred at line: [27] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved to a variable
+24:                 session.setMaxInactiveInterval(20);
+25:                 cookie=new Cookie("nama","Administrator");
+26:                 cookie.setMaxAge(15);
+27:                 response.addCookie(cookie);
+28:                 cookie=new Cookie("waktuLogin",waktu.format(waktuLogin));
+29:                 cookie.setMaxAge(20);
+30:                 response.addCookie(cookie);
+
+
+An error occurred at line: [28] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved to a variable
+25:                 cookie=new Cookie("nama","Administrator");
+26:                 cookie.setMaxAge(15);
+27:                 response.addCookie(cookie);
+28:                 cookie=new Cookie("waktuLogin",waktu.format(waktuLogin));
+29:                 cookie.setMaxAge(20);
+30:                 response.addCookie(cookie);
+31:             }else{
+
+
+An error occurred at line: [29] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved
+26:                 cookie.setMaxAge(15);
+27:                 response.addCookie(cookie);
+28:                 cookie=new Cookie("waktuLogin",waktu.format(waktuLogin));
+29:                 cookie.setMaxAge(20);
+30:                 response.addCookie(cookie);
+31:             }else{
+32:                 cookie=new Cookie("keterangan","User ID atau Password salah");
+
+
+An error occurred at line: [30] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved to a variable
+27:                 response.addCookie(cookie);
+28:                 cookie=new Cookie("waktuLogin",waktu.format(waktuLogin));
+29:                 cookie.setMaxAge(20);
+30:                 response.addCookie(cookie);
+31:             }else{
+32:                 cookie=new Cookie("keterangan","User ID atau Password salah");
+33:                 cookie.setMaxAge(15);
+
+
+An error occurred at line: [32] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved to a variable
+29:                 cookie.setMaxAge(20);
+30:                 response.addCookie(cookie);
+31:             }else{
+32:                 cookie=new Cookie("keterangan","User ID atau Password salah");
+33:                 cookie.setMaxAge(15);
+34:                 response.addCookie(cookie);
+35:             }
+
+
+An error occurred at line: [33] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved
+30:                 response.addCookie(cookie);
+31:             }else{
+32:                 cookie=new Cookie("keterangan","User ID atau Password salah");
+33:                 cookie.setMaxAge(15);
+34:                 response.addCookie(cookie);
+35:             }
+36:             response.sendRedirect("index.jsp");
+
+
+An error occurred at line: [34] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved to a variable
+31:             }else{
+32:                 cookie=new Cookie("keterangan","User ID atau Password salah");
+33:                 cookie.setMaxAge(15);
+34:                 response.addCookie(cookie);
+35:             }
+36:             response.sendRedirect("index.jsp");
+37:         %>
+
+
+Stacktrace:] with root cause
+	org.apache.jasper.JasperException: Unable to compile class for JSP: 
+
+An error occurred at line: [22] in the jsp file: [/validasi.jsp]
+The method getAttribute(String) in the type HttpSession is not applicable for the arguments (String, String)
+19:             if ((userId!=null)&&(userId.equalsIgnoreCase("ADMIN"))&&(password!=null)&&(password.equalsIgnoreCase("ADMIN"))){
+20:                 java.text.SimpleDateFormat waktu = new java.text.SimpleDateFormat("HH:mm:ss dd-MM-yyyy");
+21:                 java.util.Date waktuLogin = new java.util.Date();
+22:                 session.getAttribute("userLogin","Administrasi");
+23:                 session.getAttribute("waktuLogin",waktu.format(waktuLogin));
+24:                 session.setMaxInactiveInterval(20);
+25:                 cookie=new Cookie("nama","Administrator");
+
+
+An error occurred at line: [23] in the jsp file: [/validasi.jsp]
+The method getAttribute(String) in the type HttpSession is not applicable for the arguments (String, String)
+20:                 java.text.SimpleDateFormat waktu = new java.text.SimpleDateFormat("HH:mm:ss dd-MM-yyyy");
+21:                 java.util.Date waktuLogin = new java.util.Date();
+22:                 session.getAttribute("userLogin","Administrasi");
+23:                 session.getAttribute("waktuLogin",waktu.format(waktuLogin));
+24:                 session.setMaxInactiveInterval(20);
+25:                 cookie=new Cookie("nama","Administrator");
+26:                 cookie.setMaxAge(15);
+
+
+An error occurred at line: [25] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved to a variable
+22:                 session.getAttribute("userLogin","Administrasi");
+23:                 session.getAttribute("waktuLogin",waktu.format(waktuLogin));
+24:                 session.setMaxInactiveInterval(20);
+25:                 cookie=new Cookie("nama","Administrator");
+26:                 cookie.setMaxAge(15);
+27:                 response.addCookie(cookie);
+28:                 cookie=new Cookie("waktuLogin",waktu.format(waktuLogin));
+
+
+An error occurred at line: [26] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved
+23:                 session.getAttribute("waktuLogin",waktu.format(waktuLogin));
+24:                 session.setMaxInactiveInterval(20);
+25:                 cookie=new Cookie("nama","Administrator");
+26:                 cookie.setMaxAge(15);
+27:                 response.addCookie(cookie);
+28:                 cookie=new Cookie("waktuLogin",waktu.format(waktuLogin));
+29:                 cookie.setMaxAge(20);
+
+
+An error occurred at line: [27] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved to a variable
+24:                 session.setMaxInactiveInterval(20);
+25:                 cookie=new Cookie("nama","Administrator");
+26:                 cookie.setMaxAge(15);
+27:                 response.addCookie(cookie);
+28:                 cookie=new Cookie("waktuLogin",waktu.format(waktuLogin));
+29:                 cookie.setMaxAge(20);
+30:                 response.addCookie(cookie);
+
+
+An error occurred at line: [28] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved to a variable
+25:                 cookie=new Cookie("nama","Administrator");
+26:                 cookie.setMaxAge(15);
+27:                 response.addCookie(cookie);
+28:                 cookie=new Cookie("waktuLogin",waktu.format(waktuLogin));
+29:                 cookie.setMaxAge(20);
+30:                 response.addCookie(cookie);
+31:             }else{
+
+
+An error occurred at line: [29] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved
+26:                 cookie.setMaxAge(15);
+27:                 response.addCookie(cookie);
+28:                 cookie=new Cookie("waktuLogin",waktu.format(waktuLogin));
+29:                 cookie.setMaxAge(20);
+30:                 response.addCookie(cookie);
+31:             }else{
+32:                 cookie=new Cookie("keterangan","User ID atau Password salah");
+
+
+An error occurred at line: [30] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved to a variable
+27:                 response.addCookie(cookie);
+28:                 cookie=new Cookie("waktuLogin",waktu.format(waktuLogin));
+29:                 cookie.setMaxAge(20);
+30:                 response.addCookie(cookie);
+31:             }else{
+32:                 cookie=new Cookie("keterangan","User ID atau Password salah");
+33:                 cookie.setMaxAge(15);
+
+
+An error occurred at line: [32] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved to a variable
+29:                 cookie.setMaxAge(20);
+30:                 response.addCookie(cookie);
+31:             }else{
+32:                 cookie=new Cookie("keterangan","User ID atau Password salah");
+33:                 cookie.setMaxAge(15);
+34:                 response.addCookie(cookie);
+35:             }
+
+
+An error occurred at line: [33] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved
+30:                 response.addCookie(cookie);
+31:             }else{
+32:                 cookie=new Cookie("keterangan","User ID atau Password salah");
+33:                 cookie.setMaxAge(15);
+34:                 response.addCookie(cookie);
+35:             }
+36:             response.sendRedirect("index.jsp");
+
+
+An error occurred at line: [34] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved to a variable
+31:             }else{
+32:                 cookie=new Cookie("keterangan","User ID atau Password salah");
+33:                 cookie.setMaxAge(15);
+34:                 response.addCookie(cookie);
+35:             }
+36:             response.sendRedirect("index.jsp");
+37:         %>
+
+
+Stacktrace:
+		at org.apache.jasper.compiler.DefaultErrorHandler.javacError(DefaultErrorHandler.java:102)
+		at org.apache.jasper.compiler.ErrorDispatcher.javacError(ErrorDispatcher.java:214)
+		at org.apache.jasper.compiler.JDTCompiler.generateClass(JDTCompiler.java:513)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:402)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:372)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:356)
+		at org.apache.jasper.JspCompilationContext.compile(JspCompilationContext.java:603)
+		at org.apache.jasper.servlet.JspServletWrapper.service(JspServletWrapper.java:396)
+		at org.apache.jasper.servlet.JspServlet.serviceJspFile(JspServlet.java:380)
+		at org.apache.jasper.servlet.JspServlet.service(JspServlet.java:328)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:205)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:673)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:340)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1744)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61)
+		at java.base/java.lang.Thread.run(Thread.java:1589)
+31-Oct-2023 22:54:26.858 SEVERE [http-nio-8080-exec-7] org.apache.catalina.core.StandardWrapperValve.invoke Servlet.service() for servlet [jsp] in context with path [/projectLogin] threw exception [Unable to compile class for JSP: 
+
+An error occurred at line: [22] in the jsp file: [/validasi.jsp]
+The method getAttribute(String) in the type HttpSession is not applicable for the arguments (String, String)
+19:             if ((userId!=null)&&(userId.equalsIgnoreCase("ADMIN"))&&(password!=null)&&(password.equalsIgnoreCase("ADMIN"))){
+20:                 java.text.SimpleDateFormat waktu = new java.text.SimpleDateFormat("HH:mm:ss dd-MM-yyyy");
+21:                 java.util.Date waktuLogin = new java.util.Date();
+22:                 session.getAttribute("userLogin","Administrasi");
+23:                 session.getAttribute("waktuLogin",waktu.format(waktuLogin));
+24:                 session.setMaxInactiveInterval(20);
+25:                 cookie=new Cookie("nama","Administrator");
+
+
+An error occurred at line: [23] in the jsp file: [/validasi.jsp]
+The method getAttribute(String) in the type HttpSession is not applicable for the arguments (String, String)
+20:                 java.text.SimpleDateFormat waktu = new java.text.SimpleDateFormat("HH:mm:ss dd-MM-yyyy");
+21:                 java.util.Date waktuLogin = new java.util.Date();
+22:                 session.getAttribute("userLogin","Administrasi");
+23:                 session.getAttribute("waktuLogin",waktu.format(waktuLogin));
+24:                 session.setMaxInactiveInterval(20);
+25:                 cookie=new Cookie("nama","Administrator");
+26:                 cookie.setMaxAge(15);
+
+
+An error occurred at line: [25] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved to a variable
+22:                 session.getAttribute("userLogin","Administrasi");
+23:                 session.getAttribute("waktuLogin",waktu.format(waktuLogin));
+24:                 session.setMaxInactiveInterval(20);
+25:                 cookie=new Cookie("nama","Administrator");
+26:                 cookie.setMaxAge(15);
+27:                 response.addCookie(cookie);
+28:                 cookie=new Cookie("waktuLogin",waktu.format(waktuLogin));
+
+
+An error occurred at line: [26] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved
+23:                 session.getAttribute("waktuLogin",waktu.format(waktuLogin));
+24:                 session.setMaxInactiveInterval(20);
+25:                 cookie=new Cookie("nama","Administrator");
+26:                 cookie.setMaxAge(15);
+27:                 response.addCookie(cookie);
+28:                 cookie=new Cookie("waktuLogin",waktu.format(waktuLogin));
+29:                 cookie.setMaxAge(20);
+
+
+An error occurred at line: [27] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved to a variable
+24:                 session.setMaxInactiveInterval(20);
+25:                 cookie=new Cookie("nama","Administrator");
+26:                 cookie.setMaxAge(15);
+27:                 response.addCookie(cookie);
+28:                 cookie=new Cookie("waktuLogin",waktu.format(waktuLogin));
+29:                 cookie.setMaxAge(20);
+30:                 response.addCookie(cookie);
+
+
+An error occurred at line: [28] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved to a variable
+25:                 cookie=new Cookie("nama","Administrator");
+26:                 cookie.setMaxAge(15);
+27:                 response.addCookie(cookie);
+28:                 cookie=new Cookie("waktuLogin",waktu.format(waktuLogin));
+29:                 cookie.setMaxAge(20);
+30:                 response.addCookie(cookie);
+31:             }else{
+
+
+An error occurred at line: [29] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved
+26:                 cookie.setMaxAge(15);
+27:                 response.addCookie(cookie);
+28:                 cookie=new Cookie("waktuLogin",waktu.format(waktuLogin));
+29:                 cookie.setMaxAge(20);
+30:                 response.addCookie(cookie);
+31:             }else{
+32:                 cookie=new Cookie("keterangan","User ID atau Password salah");
+
+
+An error occurred at line: [30] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved to a variable
+27:                 response.addCookie(cookie);
+28:                 cookie=new Cookie("waktuLogin",waktu.format(waktuLogin));
+29:                 cookie.setMaxAge(20);
+30:                 response.addCookie(cookie);
+31:             }else{
+32:                 cookie=new Cookie("keterangan","User ID atau Password salah");
+33:                 cookie.setMaxAge(15);
+
+
+An error occurred at line: [32] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved to a variable
+29:                 cookie.setMaxAge(20);
+30:                 response.addCookie(cookie);
+31:             }else{
+32:                 cookie=new Cookie("keterangan","User ID atau Password salah");
+33:                 cookie.setMaxAge(15);
+34:                 response.addCookie(cookie);
+35:             }
+
+
+An error occurred at line: [33] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved
+30:                 response.addCookie(cookie);
+31:             }else{
+32:                 cookie=new Cookie("keterangan","User ID atau Password salah");
+33:                 cookie.setMaxAge(15);
+34:                 response.addCookie(cookie);
+35:             }
+36:             response.sendRedirect("index.jsp");
+
+
+An error occurred at line: [34] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved to a variable
+31:             }else{
+32:                 cookie=new Cookie("keterangan","User ID atau Password salah");
+33:                 cookie.setMaxAge(15);
+34:                 response.addCookie(cookie);
+35:             }
+36:             response.sendRedirect("index.jsp");
+37:         %>
+
+
+Stacktrace:] with root cause
+	org.apache.jasper.JasperException: Unable to compile class for JSP: 
+
+An error occurred at line: [22] in the jsp file: [/validasi.jsp]
+The method getAttribute(String) in the type HttpSession is not applicable for the arguments (String, String)
+19:             if ((userId!=null)&&(userId.equalsIgnoreCase("ADMIN"))&&(password!=null)&&(password.equalsIgnoreCase("ADMIN"))){
+20:                 java.text.SimpleDateFormat waktu = new java.text.SimpleDateFormat("HH:mm:ss dd-MM-yyyy");
+21:                 java.util.Date waktuLogin = new java.util.Date();
+22:                 session.getAttribute("userLogin","Administrasi");
+23:                 session.getAttribute("waktuLogin",waktu.format(waktuLogin));
+24:                 session.setMaxInactiveInterval(20);
+25:                 cookie=new Cookie("nama","Administrator");
+
+
+An error occurred at line: [23] in the jsp file: [/validasi.jsp]
+The method getAttribute(String) in the type HttpSession is not applicable for the arguments (String, String)
+20:                 java.text.SimpleDateFormat waktu = new java.text.SimpleDateFormat("HH:mm:ss dd-MM-yyyy");
+21:                 java.util.Date waktuLogin = new java.util.Date();
+22:                 session.getAttribute("userLogin","Administrasi");
+23:                 session.getAttribute("waktuLogin",waktu.format(waktuLogin));
+24:                 session.setMaxInactiveInterval(20);
+25:                 cookie=new Cookie("nama","Administrator");
+26:                 cookie.setMaxAge(15);
+
+
+An error occurred at line: [25] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved to a variable
+22:                 session.getAttribute("userLogin","Administrasi");
+23:                 session.getAttribute("waktuLogin",waktu.format(waktuLogin));
+24:                 session.setMaxInactiveInterval(20);
+25:                 cookie=new Cookie("nama","Administrator");
+26:                 cookie.setMaxAge(15);
+27:                 response.addCookie(cookie);
+28:                 cookie=new Cookie("waktuLogin",waktu.format(waktuLogin));
+
+
+An error occurred at line: [26] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved
+23:                 session.getAttribute("waktuLogin",waktu.format(waktuLogin));
+24:                 session.setMaxInactiveInterval(20);
+25:                 cookie=new Cookie("nama","Administrator");
+26:                 cookie.setMaxAge(15);
+27:                 response.addCookie(cookie);
+28:                 cookie=new Cookie("waktuLogin",waktu.format(waktuLogin));
+29:                 cookie.setMaxAge(20);
+
+
+An error occurred at line: [27] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved to a variable
+24:                 session.setMaxInactiveInterval(20);
+25:                 cookie=new Cookie("nama","Administrator");
+26:                 cookie.setMaxAge(15);
+27:                 response.addCookie(cookie);
+28:                 cookie=new Cookie("waktuLogin",waktu.format(waktuLogin));
+29:                 cookie.setMaxAge(20);
+30:                 response.addCookie(cookie);
+
+
+An error occurred at line: [28] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved to a variable
+25:                 cookie=new Cookie("nama","Administrator");
+26:                 cookie.setMaxAge(15);
+27:                 response.addCookie(cookie);
+28:                 cookie=new Cookie("waktuLogin",waktu.format(waktuLogin));
+29:                 cookie.setMaxAge(20);
+30:                 response.addCookie(cookie);
+31:             }else{
+
+
+An error occurred at line: [29] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved
+26:                 cookie.setMaxAge(15);
+27:                 response.addCookie(cookie);
+28:                 cookie=new Cookie("waktuLogin",waktu.format(waktuLogin));
+29:                 cookie.setMaxAge(20);
+30:                 response.addCookie(cookie);
+31:             }else{
+32:                 cookie=new Cookie("keterangan","User ID atau Password salah");
+
+
+An error occurred at line: [30] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved to a variable
+27:                 response.addCookie(cookie);
+28:                 cookie=new Cookie("waktuLogin",waktu.format(waktuLogin));
+29:                 cookie.setMaxAge(20);
+30:                 response.addCookie(cookie);
+31:             }else{
+32:                 cookie=new Cookie("keterangan","User ID atau Password salah");
+33:                 cookie.setMaxAge(15);
+
+
+An error occurred at line: [32] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved to a variable
+29:                 cookie.setMaxAge(20);
+30:                 response.addCookie(cookie);
+31:             }else{
+32:                 cookie=new Cookie("keterangan","User ID atau Password salah");
+33:                 cookie.setMaxAge(15);
+34:                 response.addCookie(cookie);
+35:             }
+
+
+An error occurred at line: [33] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved
+30:                 response.addCookie(cookie);
+31:             }else{
+32:                 cookie=new Cookie("keterangan","User ID atau Password salah");
+33:                 cookie.setMaxAge(15);
+34:                 response.addCookie(cookie);
+35:             }
+36:             response.sendRedirect("index.jsp");
+
+
+An error occurred at line: [34] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved to a variable
+31:             }else{
+32:                 cookie=new Cookie("keterangan","User ID atau Password salah");
+33:                 cookie.setMaxAge(15);
+34:                 response.addCookie(cookie);
+35:             }
+36:             response.sendRedirect("index.jsp");
+37:         %>
+
+
+Stacktrace:
+		at org.apache.jasper.compiler.DefaultErrorHandler.javacError(DefaultErrorHandler.java:102)
+		at org.apache.jasper.compiler.ErrorDispatcher.javacError(ErrorDispatcher.java:214)
+		at org.apache.jasper.compiler.JDTCompiler.generateClass(JDTCompiler.java:513)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:402)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:372)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:356)
+		at org.apache.jasper.JspCompilationContext.compile(JspCompilationContext.java:603)
+		at org.apache.jasper.servlet.JspServletWrapper.service(JspServletWrapper.java:396)
+		at org.apache.jasper.servlet.JspServlet.serviceJspFile(JspServlet.java:380)
+		at org.apache.jasper.servlet.JspServlet.service(JspServlet.java:328)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:205)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:673)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:340)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1744)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61)
+		at java.base/java.lang.Thread.run(Thread.java:1589)
+31-Oct-2023 22:54:34.895 SEVERE [http-nio-8080-exec-9] org.apache.catalina.core.StandardWrapperValve.invoke Servlet.service() for servlet [jsp] in context with path [/projectLogin] threw exception [Unable to compile class for JSP: 
+
+An error occurred at line: [22] in the jsp file: [/validasi.jsp]
+The method getAttribute(String) in the type HttpSession is not applicable for the arguments (String, String)
+19:             if ((userId!=null)&&(userId.equalsIgnoreCase("ADMIN"))&&(password!=null)&&(password.equalsIgnoreCase("ADMIN"))){
+20:                 java.text.SimpleDateFormat waktu = new java.text.SimpleDateFormat("HH:mm:ss dd-MM-yyyy");
+21:                 java.util.Date waktuLogin = new java.util.Date();
+22:                 session.getAttribute("userLogin","Administrasi");
+23:                 session.getAttribute("waktuLogin",waktu.format(waktuLogin));
+24:                 session.setMaxInactiveInterval(20);
+25:                 cookie=new Cookie("nama","Administrator");
+
+
+An error occurred at line: [23] in the jsp file: [/validasi.jsp]
+The method getAttribute(String) in the type HttpSession is not applicable for the arguments (String, String)
+20:                 java.text.SimpleDateFormat waktu = new java.text.SimpleDateFormat("HH:mm:ss dd-MM-yyyy");
+21:                 java.util.Date waktuLogin = new java.util.Date();
+22:                 session.getAttribute("userLogin","Administrasi");
+23:                 session.getAttribute("waktuLogin",waktu.format(waktuLogin));
+24:                 session.setMaxInactiveInterval(20);
+25:                 cookie=new Cookie("nama","Administrator");
+26:                 cookie.setMaxAge(15);
+
+
+An error occurred at line: [25] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved to a variable
+22:                 session.getAttribute("userLogin","Administrasi");
+23:                 session.getAttribute("waktuLogin",waktu.format(waktuLogin));
+24:                 session.setMaxInactiveInterval(20);
+25:                 cookie=new Cookie("nama","Administrator");
+26:                 cookie.setMaxAge(15);
+27:                 response.addCookie(cookie);
+28:                 cookie=new Cookie("waktuLogin",waktu.format(waktuLogin));
+
+
+An error occurred at line: [26] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved
+23:                 session.getAttribute("waktuLogin",waktu.format(waktuLogin));
+24:                 session.setMaxInactiveInterval(20);
+25:                 cookie=new Cookie("nama","Administrator");
+26:                 cookie.setMaxAge(15);
+27:                 response.addCookie(cookie);
+28:                 cookie=new Cookie("waktuLogin",waktu.format(waktuLogin));
+29:                 cookie.setMaxAge(20);
+
+
+An error occurred at line: [27] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved to a variable
+24:                 session.setMaxInactiveInterval(20);
+25:                 cookie=new Cookie("nama","Administrator");
+26:                 cookie.setMaxAge(15);
+27:                 response.addCookie(cookie);
+28:                 cookie=new Cookie("waktuLogin",waktu.format(waktuLogin));
+29:                 cookie.setMaxAge(20);
+30:                 response.addCookie(cookie);
+
+
+An error occurred at line: [28] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved to a variable
+25:                 cookie=new Cookie("nama","Administrator");
+26:                 cookie.setMaxAge(15);
+27:                 response.addCookie(cookie);
+28:                 cookie=new Cookie("waktuLogin",waktu.format(waktuLogin));
+29:                 cookie.setMaxAge(20);
+30:                 response.addCookie(cookie);
+31:             }else{
+
+
+An error occurred at line: [29] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved
+26:                 cookie.setMaxAge(15);
+27:                 response.addCookie(cookie);
+28:                 cookie=new Cookie("waktuLogin",waktu.format(waktuLogin));
+29:                 cookie.setMaxAge(20);
+30:                 response.addCookie(cookie);
+31:             }else{
+32:                 cookie=new Cookie("keterangan","User ID atau Password salah");
+
+
+An error occurred at line: [30] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved to a variable
+27:                 response.addCookie(cookie);
+28:                 cookie=new Cookie("waktuLogin",waktu.format(waktuLogin));
+29:                 cookie.setMaxAge(20);
+30:                 response.addCookie(cookie);
+31:             }else{
+32:                 cookie=new Cookie("keterangan","User ID atau Password salah");
+33:                 cookie.setMaxAge(15);
+
+
+An error occurred at line: [32] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved to a variable
+29:                 cookie.setMaxAge(20);
+30:                 response.addCookie(cookie);
+31:             }else{
+32:                 cookie=new Cookie("keterangan","User ID atau Password salah");
+33:                 cookie.setMaxAge(15);
+34:                 response.addCookie(cookie);
+35:             }
+
+
+An error occurred at line: [33] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved
+30:                 response.addCookie(cookie);
+31:             }else{
+32:                 cookie=new Cookie("keterangan","User ID atau Password salah");
+33:                 cookie.setMaxAge(15);
+34:                 response.addCookie(cookie);
+35:             }
+36:             response.sendRedirect("index.jsp");
+
+
+An error occurred at line: [34] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved to a variable
+31:             }else{
+32:                 cookie=new Cookie("keterangan","User ID atau Password salah");
+33:                 cookie.setMaxAge(15);
+34:                 response.addCookie(cookie);
+35:             }
+36:             response.sendRedirect("index.jsp");
+37:         %>
+
+
+Stacktrace:] with root cause
+	org.apache.jasper.JasperException: Unable to compile class for JSP: 
+
+An error occurred at line: [22] in the jsp file: [/validasi.jsp]
+The method getAttribute(String) in the type HttpSession is not applicable for the arguments (String, String)
+19:             if ((userId!=null)&&(userId.equalsIgnoreCase("ADMIN"))&&(password!=null)&&(password.equalsIgnoreCase("ADMIN"))){
+20:                 java.text.SimpleDateFormat waktu = new java.text.SimpleDateFormat("HH:mm:ss dd-MM-yyyy");
+21:                 java.util.Date waktuLogin = new java.util.Date();
+22:                 session.getAttribute("userLogin","Administrasi");
+23:                 session.getAttribute("waktuLogin",waktu.format(waktuLogin));
+24:                 session.setMaxInactiveInterval(20);
+25:                 cookie=new Cookie("nama","Administrator");
+
+
+An error occurred at line: [23] in the jsp file: [/validasi.jsp]
+The method getAttribute(String) in the type HttpSession is not applicable for the arguments (String, String)
+20:                 java.text.SimpleDateFormat waktu = new java.text.SimpleDateFormat("HH:mm:ss dd-MM-yyyy");
+21:                 java.util.Date waktuLogin = new java.util.Date();
+22:                 session.getAttribute("userLogin","Administrasi");
+23:                 session.getAttribute("waktuLogin",waktu.format(waktuLogin));
+24:                 session.setMaxInactiveInterval(20);
+25:                 cookie=new Cookie("nama","Administrator");
+26:                 cookie.setMaxAge(15);
+
+
+An error occurred at line: [25] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved to a variable
+22:                 session.getAttribute("userLogin","Administrasi");
+23:                 session.getAttribute("waktuLogin",waktu.format(waktuLogin));
+24:                 session.setMaxInactiveInterval(20);
+25:                 cookie=new Cookie("nama","Administrator");
+26:                 cookie.setMaxAge(15);
+27:                 response.addCookie(cookie);
+28:                 cookie=new Cookie("waktuLogin",waktu.format(waktuLogin));
+
+
+An error occurred at line: [26] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved
+23:                 session.getAttribute("waktuLogin",waktu.format(waktuLogin));
+24:                 session.setMaxInactiveInterval(20);
+25:                 cookie=new Cookie("nama","Administrator");
+26:                 cookie.setMaxAge(15);
+27:                 response.addCookie(cookie);
+28:                 cookie=new Cookie("waktuLogin",waktu.format(waktuLogin));
+29:                 cookie.setMaxAge(20);
+
+
+An error occurred at line: [27] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved to a variable
+24:                 session.setMaxInactiveInterval(20);
+25:                 cookie=new Cookie("nama","Administrator");
+26:                 cookie.setMaxAge(15);
+27:                 response.addCookie(cookie);
+28:                 cookie=new Cookie("waktuLogin",waktu.format(waktuLogin));
+29:                 cookie.setMaxAge(20);
+30:                 response.addCookie(cookie);
+
+
+An error occurred at line: [28] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved to a variable
+25:                 cookie=new Cookie("nama","Administrator");
+26:                 cookie.setMaxAge(15);
+27:                 response.addCookie(cookie);
+28:                 cookie=new Cookie("waktuLogin",waktu.format(waktuLogin));
+29:                 cookie.setMaxAge(20);
+30:                 response.addCookie(cookie);
+31:             }else{
+
+
+An error occurred at line: [29] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved
+26:                 cookie.setMaxAge(15);
+27:                 response.addCookie(cookie);
+28:                 cookie=new Cookie("waktuLogin",waktu.format(waktuLogin));
+29:                 cookie.setMaxAge(20);
+30:                 response.addCookie(cookie);
+31:             }else{
+32:                 cookie=new Cookie("keterangan","User ID atau Password salah");
+
+
+An error occurred at line: [30] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved to a variable
+27:                 response.addCookie(cookie);
+28:                 cookie=new Cookie("waktuLogin",waktu.format(waktuLogin));
+29:                 cookie.setMaxAge(20);
+30:                 response.addCookie(cookie);
+31:             }else{
+32:                 cookie=new Cookie("keterangan","User ID atau Password salah");
+33:                 cookie.setMaxAge(15);
+
+
+An error occurred at line: [32] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved to a variable
+29:                 cookie.setMaxAge(20);
+30:                 response.addCookie(cookie);
+31:             }else{
+32:                 cookie=new Cookie("keterangan","User ID atau Password salah");
+33:                 cookie.setMaxAge(15);
+34:                 response.addCookie(cookie);
+35:             }
+
+
+An error occurred at line: [33] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved
+30:                 response.addCookie(cookie);
+31:             }else{
+32:                 cookie=new Cookie("keterangan","User ID atau Password salah");
+33:                 cookie.setMaxAge(15);
+34:                 response.addCookie(cookie);
+35:             }
+36:             response.sendRedirect("index.jsp");
+
+
+An error occurred at line: [34] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved to a variable
+31:             }else{
+32:                 cookie=new Cookie("keterangan","User ID atau Password salah");
+33:                 cookie.setMaxAge(15);
+34:                 response.addCookie(cookie);
+35:             }
+36:             response.sendRedirect("index.jsp");
+37:         %>
+
+
+Stacktrace:
+		at org.apache.jasper.compiler.DefaultErrorHandler.javacError(DefaultErrorHandler.java:102)
+		at org.apache.jasper.compiler.ErrorDispatcher.javacError(ErrorDispatcher.java:214)
+		at org.apache.jasper.compiler.JDTCompiler.generateClass(JDTCompiler.java:513)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:402)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:372)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:356)
+		at org.apache.jasper.JspCompilationContext.compile(JspCompilationContext.java:603)
+		at org.apache.jasper.servlet.JspServletWrapper.service(JspServletWrapper.java:396)
+		at org.apache.jasper.servlet.JspServlet.serviceJspFile(JspServlet.java:380)
+		at org.apache.jasper.servlet.JspServlet.service(JspServlet.java:328)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:205)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:673)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:340)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1744)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61)
+		at java.base/java.lang.Thread.run(Thread.java:1589)
+31-Oct-2023 22:55:47.812 SEVERE [http-nio-8080-exec-10] org.apache.catalina.core.StandardWrapperValve.invoke Servlet.service() for servlet [jsp] in context with path [/projectLogin] threw exception [Unable to compile class for JSP: 
+
+An error occurred at line: [22] in the jsp file: [/validasi.jsp]
+The method getAttribute(String) in the type HttpSession is not applicable for the arguments (String, String)
+19:             if ((userId!=null)&&(userId.equalsIgnoreCase("ADMIN"))&&(password!=null)&&(password.equalsIgnoreCase("ADMIN"))){
+20:                 java.text.SimpleDateFormat waktu = new java.text.SimpleDateFormat("HH:mm:ss dd-MM-yyyy");
+21:                 java.util.Date waktuLogin = new java.util.Date();
+22:                 session.getAttribute("userLogin","Administrasi");
+23:                 session.getAttribute("waktuLogin",waktu.format(waktuLogin));
+24:                 session.setMaxInactiveInterval(20);
+25:                 cookie=new Cookie("nama","Administrator");
+
+
+An error occurred at line: [23] in the jsp file: [/validasi.jsp]
+The method getAttribute(String) in the type HttpSession is not applicable for the arguments (String, String)
+20:                 java.text.SimpleDateFormat waktu = new java.text.SimpleDateFormat("HH:mm:ss dd-MM-yyyy");
+21:                 java.util.Date waktuLogin = new java.util.Date();
+22:                 session.getAttribute("userLogin","Administrasi");
+23:                 session.getAttribute("waktuLogin",waktu.format(waktuLogin));
+24:                 session.setMaxInactiveInterval(20);
+25:                 cookie=new Cookie("nama","Administrator");
+26:                 cookie.setMaxAge(15);
+
+
+An error occurred at line: [25] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved to a variable
+22:                 session.getAttribute("userLogin","Administrasi");
+23:                 session.getAttribute("waktuLogin",waktu.format(waktuLogin));
+24:                 session.setMaxInactiveInterval(20);
+25:                 cookie=new Cookie("nama","Administrator");
+26:                 cookie.setMaxAge(15);
+27:                 response.addCookie(cookie);
+28:                 cookie=new Cookie("waktuLogin",waktu.format(waktuLogin));
+
+
+An error occurred at line: [26] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved
+23:                 session.getAttribute("waktuLogin",waktu.format(waktuLogin));
+24:                 session.setMaxInactiveInterval(20);
+25:                 cookie=new Cookie("nama","Administrator");
+26:                 cookie.setMaxAge(15);
+27:                 response.addCookie(cookie);
+28:                 cookie=new Cookie("waktuLogin",waktu.format(waktuLogin));
+29:                 cookie.setMaxAge(20);
+
+
+An error occurred at line: [27] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved to a variable
+24:                 session.setMaxInactiveInterval(20);
+25:                 cookie=new Cookie("nama","Administrator");
+26:                 cookie.setMaxAge(15);
+27:                 response.addCookie(cookie);
+28:                 cookie=new Cookie("waktuLogin",waktu.format(waktuLogin));
+29:                 cookie.setMaxAge(20);
+30:                 response.addCookie(cookie);
+
+
+An error occurred at line: [28] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved to a variable
+25:                 cookie=new Cookie("nama","Administrator");
+26:                 cookie.setMaxAge(15);
+27:                 response.addCookie(cookie);
+28:                 cookie=new Cookie("waktuLogin",waktu.format(waktuLogin));
+29:                 cookie.setMaxAge(20);
+30:                 response.addCookie(cookie);
+31:             }else{
+
+
+An error occurred at line: [29] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved
+26:                 cookie.setMaxAge(15);
+27:                 response.addCookie(cookie);
+28:                 cookie=new Cookie("waktuLogin",waktu.format(waktuLogin));
+29:                 cookie.setMaxAge(20);
+30:                 response.addCookie(cookie);
+31:             }else{
+32:                 cookie=new Cookie("keterangan","User ID atau Password salah");
+
+
+An error occurred at line: [30] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved to a variable
+27:                 response.addCookie(cookie);
+28:                 cookie=new Cookie("waktuLogin",waktu.format(waktuLogin));
+29:                 cookie.setMaxAge(20);
+30:                 response.addCookie(cookie);
+31:             }else{
+32:                 cookie=new Cookie("keterangan","User ID atau Password salah");
+33:                 cookie.setMaxAge(15);
+
+
+An error occurred at line: [32] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved to a variable
+29:                 cookie.setMaxAge(20);
+30:                 response.addCookie(cookie);
+31:             }else{
+32:                 cookie=new Cookie("keterangan","User ID atau Password salah");
+33:                 cookie.setMaxAge(15);
+34:                 response.addCookie(cookie);
+35:             }
+
+
+An error occurred at line: [33] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved
+30:                 response.addCookie(cookie);
+31:             }else{
+32:                 cookie=new Cookie("keterangan","User ID atau Password salah");
+33:                 cookie.setMaxAge(15);
+34:                 response.addCookie(cookie);
+35:             }
+36:             response.sendRedirect("index.jsp");
+
+
+An error occurred at line: [34] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved to a variable
+31:             }else{
+32:                 cookie=new Cookie("keterangan","User ID atau Password salah");
+33:                 cookie.setMaxAge(15);
+34:                 response.addCookie(cookie);
+35:             }
+36:             response.sendRedirect("index.jsp");
+37:         %>
+
+
+Stacktrace:] with root cause
+	org.apache.jasper.JasperException: Unable to compile class for JSP: 
+
+An error occurred at line: [22] in the jsp file: [/validasi.jsp]
+The method getAttribute(String) in the type HttpSession is not applicable for the arguments (String, String)
+19:             if ((userId!=null)&&(userId.equalsIgnoreCase("ADMIN"))&&(password!=null)&&(password.equalsIgnoreCase("ADMIN"))){
+20:                 java.text.SimpleDateFormat waktu = new java.text.SimpleDateFormat("HH:mm:ss dd-MM-yyyy");
+21:                 java.util.Date waktuLogin = new java.util.Date();
+22:                 session.getAttribute("userLogin","Administrasi");
+23:                 session.getAttribute("waktuLogin",waktu.format(waktuLogin));
+24:                 session.setMaxInactiveInterval(20);
+25:                 cookie=new Cookie("nama","Administrator");
+
+
+An error occurred at line: [23] in the jsp file: [/validasi.jsp]
+The method getAttribute(String) in the type HttpSession is not applicable for the arguments (String, String)
+20:                 java.text.SimpleDateFormat waktu = new java.text.SimpleDateFormat("HH:mm:ss dd-MM-yyyy");
+21:                 java.util.Date waktuLogin = new java.util.Date();
+22:                 session.getAttribute("userLogin","Administrasi");
+23:                 session.getAttribute("waktuLogin",waktu.format(waktuLogin));
+24:                 session.setMaxInactiveInterval(20);
+25:                 cookie=new Cookie("nama","Administrator");
+26:                 cookie.setMaxAge(15);
+
+
+An error occurred at line: [25] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved to a variable
+22:                 session.getAttribute("userLogin","Administrasi");
+23:                 session.getAttribute("waktuLogin",waktu.format(waktuLogin));
+24:                 session.setMaxInactiveInterval(20);
+25:                 cookie=new Cookie("nama","Administrator");
+26:                 cookie.setMaxAge(15);
+27:                 response.addCookie(cookie);
+28:                 cookie=new Cookie("waktuLogin",waktu.format(waktuLogin));
+
+
+An error occurred at line: [26] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved
+23:                 session.getAttribute("waktuLogin",waktu.format(waktuLogin));
+24:                 session.setMaxInactiveInterval(20);
+25:                 cookie=new Cookie("nama","Administrator");
+26:                 cookie.setMaxAge(15);
+27:                 response.addCookie(cookie);
+28:                 cookie=new Cookie("waktuLogin",waktu.format(waktuLogin));
+29:                 cookie.setMaxAge(20);
+
+
+An error occurred at line: [27] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved to a variable
+24:                 session.setMaxInactiveInterval(20);
+25:                 cookie=new Cookie("nama","Administrator");
+26:                 cookie.setMaxAge(15);
+27:                 response.addCookie(cookie);
+28:                 cookie=new Cookie("waktuLogin",waktu.format(waktuLogin));
+29:                 cookie.setMaxAge(20);
+30:                 response.addCookie(cookie);
+
+
+An error occurred at line: [28] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved to a variable
+25:                 cookie=new Cookie("nama","Administrator");
+26:                 cookie.setMaxAge(15);
+27:                 response.addCookie(cookie);
+28:                 cookie=new Cookie("waktuLogin",waktu.format(waktuLogin));
+29:                 cookie.setMaxAge(20);
+30:                 response.addCookie(cookie);
+31:             }else{
+
+
+An error occurred at line: [29] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved
+26:                 cookie.setMaxAge(15);
+27:                 response.addCookie(cookie);
+28:                 cookie=new Cookie("waktuLogin",waktu.format(waktuLogin));
+29:                 cookie.setMaxAge(20);
+30:                 response.addCookie(cookie);
+31:             }else{
+32:                 cookie=new Cookie("keterangan","User ID atau Password salah");
+
+
+An error occurred at line: [30] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved to a variable
+27:                 response.addCookie(cookie);
+28:                 cookie=new Cookie("waktuLogin",waktu.format(waktuLogin));
+29:                 cookie.setMaxAge(20);
+30:                 response.addCookie(cookie);
+31:             }else{
+32:                 cookie=new Cookie("keterangan","User ID atau Password salah");
+33:                 cookie.setMaxAge(15);
+
+
+An error occurred at line: [32] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved to a variable
+29:                 cookie.setMaxAge(20);
+30:                 response.addCookie(cookie);
+31:             }else{
+32:                 cookie=new Cookie("keterangan","User ID atau Password salah");
+33:                 cookie.setMaxAge(15);
+34:                 response.addCookie(cookie);
+35:             }
+
+
+An error occurred at line: [33] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved
+30:                 response.addCookie(cookie);
+31:             }else{
+32:                 cookie=new Cookie("keterangan","User ID atau Password salah");
+33:                 cookie.setMaxAge(15);
+34:                 response.addCookie(cookie);
+35:             }
+36:             response.sendRedirect("index.jsp");
+
+
+An error occurred at line: [34] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved to a variable
+31:             }else{
+32:                 cookie=new Cookie("keterangan","User ID atau Password salah");
+33:                 cookie.setMaxAge(15);
+34:                 response.addCookie(cookie);
+35:             }
+36:             response.sendRedirect("index.jsp");
+37:         %>
+
+
+Stacktrace:
+		at org.apache.jasper.compiler.DefaultErrorHandler.javacError(DefaultErrorHandler.java:102)
+		at org.apache.jasper.compiler.ErrorDispatcher.javacError(ErrorDispatcher.java:214)
+		at org.apache.jasper.compiler.JDTCompiler.generateClass(JDTCompiler.java:513)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:402)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:372)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:356)
+		at org.apache.jasper.JspCompilationContext.compile(JspCompilationContext.java:603)
+		at org.apache.jasper.servlet.JspServletWrapper.service(JspServletWrapper.java:396)
+		at org.apache.jasper.servlet.JspServlet.serviceJspFile(JspServlet.java:380)
+		at org.apache.jasper.servlet.JspServlet.service(JspServlet.java:328)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:205)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:673)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:340)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1744)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61)
+		at java.base/java.lang.Thread.run(Thread.java:1589)
+31-Oct-2023 22:56:44.021 SEVERE [http-nio-8080-exec-5] org.apache.catalina.core.StandardWrapperValve.invoke Servlet.service() for servlet [jsp] in context with path [/projectLogin] threw exception [Unable to compile class for JSP: 
+
+An error occurred at line: [22] in the jsp file: [/validasi.jsp]
+The method getAttribute(String) in the type HttpSession is not applicable for the arguments (String, String)
+19:             if ((userId!=null)&&(userId.equalsIgnoreCase("ADMIN"))&&(password!=null)&&(password.equalsIgnoreCase("ADMIN"))){
+20:                 java.text.SimpleDateFormat waktu = new java.text.SimpleDateFormat("HH:mm:ss dd-MM-yyyy");
+21:                 java.util.Date waktuLogin = new java.util.Date();
+22:                 session.getAttribute("userLogin","Administrasi");
+23:                 session.getAttribute("waktuLogin",waktu.format(waktuLogin));
+24:                 session.setMaxInactiveInterval(20);
+25:                 cookie=new Cookie("nama","Administrator");
+
+
+An error occurred at line: [23] in the jsp file: [/validasi.jsp]
+The method getAttribute(String) in the type HttpSession is not applicable for the arguments (String, String)
+20:                 java.text.SimpleDateFormat waktu = new java.text.SimpleDateFormat("HH:mm:ss dd-MM-yyyy");
+21:                 java.util.Date waktuLogin = new java.util.Date();
+22:                 session.getAttribute("userLogin","Administrasi");
+23:                 session.getAttribute("waktuLogin",waktu.format(waktuLogin));
+24:                 session.setMaxInactiveInterval(20);
+25:                 cookie=new Cookie("nama","Administrator");
+26:                 cookie.setMaxAge(15);
+
+
+Stacktrace:] with root cause
+	org.apache.jasper.JasperException: Unable to compile class for JSP: 
+
+An error occurred at line: [22] in the jsp file: [/validasi.jsp]
+The method getAttribute(String) in the type HttpSession is not applicable for the arguments (String, String)
+19:             if ((userId!=null)&&(userId.equalsIgnoreCase("ADMIN"))&&(password!=null)&&(password.equalsIgnoreCase("ADMIN"))){
+20:                 java.text.SimpleDateFormat waktu = new java.text.SimpleDateFormat("HH:mm:ss dd-MM-yyyy");
+21:                 java.util.Date waktuLogin = new java.util.Date();
+22:                 session.getAttribute("userLogin","Administrasi");
+23:                 session.getAttribute("waktuLogin",waktu.format(waktuLogin));
+24:                 session.setMaxInactiveInterval(20);
+25:                 cookie=new Cookie("nama","Administrator");
+
+
+An error occurred at line: [23] in the jsp file: [/validasi.jsp]
+The method getAttribute(String) in the type HttpSession is not applicable for the arguments (String, String)
+20:                 java.text.SimpleDateFormat waktu = new java.text.SimpleDateFormat("HH:mm:ss dd-MM-yyyy");
+21:                 java.util.Date waktuLogin = new java.util.Date();
+22:                 session.getAttribute("userLogin","Administrasi");
+23:                 session.getAttribute("waktuLogin",waktu.format(waktuLogin));
+24:                 session.setMaxInactiveInterval(20);
+25:                 cookie=new Cookie("nama","Administrator");
+26:                 cookie.setMaxAge(15);
+
+
+Stacktrace:
+		at org.apache.jasper.compiler.DefaultErrorHandler.javacError(DefaultErrorHandler.java:102)
+		at org.apache.jasper.compiler.ErrorDispatcher.javacError(ErrorDispatcher.java:214)
+		at org.apache.jasper.compiler.JDTCompiler.generateClass(JDTCompiler.java:513)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:402)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:372)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:356)
+		at org.apache.jasper.JspCompilationContext.compile(JspCompilationContext.java:603)
+		at org.apache.jasper.servlet.JspServletWrapper.service(JspServletWrapper.java:396)
+		at org.apache.jasper.servlet.JspServlet.serviceJspFile(JspServlet.java:380)
+		at org.apache.jasper.servlet.JspServlet.service(JspServlet.java:328)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:205)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:673)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:340)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1744)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61)
+		at java.base/java.lang.Thread.run(Thread.java:1589)
+31-Oct-2023 22:58:59.515 SEVERE [http-nio-8080-exec-3] org.apache.catalina.core.StandardWrapperValve.invoke Servlet.service() for servlet [jsp] in context with path [/projectLogin] threw exception [Unable to compile class for JSP: 
+
+An error occurred at line: [22] in the jsp file: [/validasi.jsp]
+The method SetAttribute(String, String) is undefined for the type HttpSession
+19:             if ((userId!=null)&&(userId.equalsIgnoreCase("ADMIN"))&&(password!=null)&&(password.equalsIgnoreCase("ADMIN"))){
+20:                 java.text.SimpleDateFormat waktu = new java.text.SimpleDateFormat("HH:mm:ss dd-MM-yyyy");
+21:                 java.util.Date waktuLogin = new java.util.Date();
+22:                 session.SetAttribute("userLogin","Administrasi");
+23:                 session.SetAttribute("waktuLogin",waktu.format(waktuLogin));
+24:                 session.setMaxInactiveInterval(20);
+25:                 cookie=new Cookie("nama","Administrator");
+
+
+An error occurred at line: [23] in the jsp file: [/validasi.jsp]
+The method SetAttribute(String, String) is undefined for the type HttpSession
+20:                 java.text.SimpleDateFormat waktu = new java.text.SimpleDateFormat("HH:mm:ss dd-MM-yyyy");
+21:                 java.util.Date waktuLogin = new java.util.Date();
+22:                 session.SetAttribute("userLogin","Administrasi");
+23:                 session.SetAttribute("waktuLogin",waktu.format(waktuLogin));
+24:                 session.setMaxInactiveInterval(20);
+25:                 cookie=new Cookie("nama","Administrator");
+26:                 cookie.setMaxAge(15);
+
+
+Stacktrace:] with root cause
+	org.apache.jasper.JasperException: Unable to compile class for JSP: 
+
+An error occurred at line: [22] in the jsp file: [/validasi.jsp]
+The method SetAttribute(String, String) is undefined for the type HttpSession
+19:             if ((userId!=null)&&(userId.equalsIgnoreCase("ADMIN"))&&(password!=null)&&(password.equalsIgnoreCase("ADMIN"))){
+20:                 java.text.SimpleDateFormat waktu = new java.text.SimpleDateFormat("HH:mm:ss dd-MM-yyyy");
+21:                 java.util.Date waktuLogin = new java.util.Date();
+22:                 session.SetAttribute("userLogin","Administrasi");
+23:                 session.SetAttribute("waktuLogin",waktu.format(waktuLogin));
+24:                 session.setMaxInactiveInterval(20);
+25:                 cookie=new Cookie("nama","Administrator");
+
+
+An error occurred at line: [23] in the jsp file: [/validasi.jsp]
+The method SetAttribute(String, String) is undefined for the type HttpSession
+20:                 java.text.SimpleDateFormat waktu = new java.text.SimpleDateFormat("HH:mm:ss dd-MM-yyyy");
+21:                 java.util.Date waktuLogin = new java.util.Date();
+22:                 session.SetAttribute("userLogin","Administrasi");
+23:                 session.SetAttribute("waktuLogin",waktu.format(waktuLogin));
+24:                 session.setMaxInactiveInterval(20);
+25:                 cookie=new Cookie("nama","Administrator");
+26:                 cookie.setMaxAge(15);
+
+
+Stacktrace:
+		at org.apache.jasper.compiler.DefaultErrorHandler.javacError(DefaultErrorHandler.java:102)
+		at org.apache.jasper.compiler.ErrorDispatcher.javacError(ErrorDispatcher.java:214)
+		at org.apache.jasper.compiler.JDTCompiler.generateClass(JDTCompiler.java:513)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:402)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:372)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:356)
+		at org.apache.jasper.JspCompilationContext.compile(JspCompilationContext.java:603)
+		at org.apache.jasper.servlet.JspServletWrapper.service(JspServletWrapper.java:396)
+		at org.apache.jasper.servlet.JspServlet.serviceJspFile(JspServlet.java:380)
+		at org.apache.jasper.servlet.JspServlet.service(JspServlet.java:328)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:205)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:673)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:340)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1744)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61)
+		at java.base/java.lang.Thread.run(Thread.java:1589)
+31-Oct-2023 22:59:31.510 SEVERE [http-nio-8080-exec-10] org.apache.catalina.core.StandardWrapperValve.invoke Servlet.service() for servlet [jsp] in context with path [/projectLogin] threw exception [An exception occurred processing [/validasi.jsp] at line [30]
+
+27:                 response.addCookie(cookie);
+28:                 cookie=new Cookie("waktuLogin",waktu.format(waktuLogin));
+29:                 cookie.setMaxAge(20);
+30:                 response.addCookie(cookie);
+31:             }else{
+32:                 cookie=new Cookie("keterangan","User ID atau Password salah");
+33:                 cookie.setMaxAge(15);
+
+
+Stacktrace:] with root cause
+	java.lang.IllegalArgumentException: An invalid character [32] was present in the Cookie value
+		at org.apache.tomcat.util.http.Rfc6265CookieProcessor.validateCookieValue(Rfc6265CookieProcessor.java:220)
+		at org.apache.tomcat.util.http.Rfc6265CookieProcessor.generateHeader(Rfc6265CookieProcessor.java:118)
+		at org.apache.catalina.connector.Response.generateCookieString(Response.java:947)
+		at org.apache.catalina.connector.Response.addCookie(Response.java:903)
+		at org.apache.catalina.connector.ResponseFacade.addCookie(ResponseFacade.java:302)
+		at org.apache.jsp.validasi_jsp._jspService(validasi_jsp.java:147)
+		at org.apache.jasper.runtime.HttpJspBase.service(HttpJspBase.java:70)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+		at org.apache.jasper.servlet.JspServletWrapper.service(JspServletWrapper.java:456)
+		at org.apache.jasper.servlet.JspServlet.serviceJspFile(JspServlet.java:380)
+		at org.apache.jasper.servlet.JspServlet.service(JspServlet.java:328)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:205)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:673)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:340)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1744)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61)
+		at java.base/java.lang.Thread.run(Thread.java:1589)
+31-Oct-2023 23:01:34.526 SEVERE [http-nio-8080-exec-4] org.apache.catalina.core.StandardWrapperValve.invoke Servlet.service() for servlet [jsp] in context with path [/projectLogin] threw exception [An exception occurred processing [/validasi.jsp] at line [30]
+
+27:                 response.addCookie(cookie);
+28:                 cookie=new Cookie("waktuLogin",waktu.format(waktuLogin));
+29:                 cookie.setMaxAge(20);
+30:                 response.addCookie(cookie);
+31:             }else{
+32:                 cookie=new Cookie("keterangan","User ID atau Password salah");
+33:                 cookie.setMaxAge(15);
+
+
+Stacktrace:] with root cause
+	java.lang.IllegalArgumentException: An invalid character [32] was present in the Cookie value
+		at org.apache.tomcat.util.http.Rfc6265CookieProcessor.validateCookieValue(Rfc6265CookieProcessor.java:220)
+		at org.apache.tomcat.util.http.Rfc6265CookieProcessor.generateHeader(Rfc6265CookieProcessor.java:118)
+		at org.apache.catalina.connector.Response.generateCookieString(Response.java:947)
+		at org.apache.catalina.connector.Response.addCookie(Response.java:903)
+		at org.apache.catalina.connector.ResponseFacade.addCookie(ResponseFacade.java:302)
+		at org.apache.jsp.validasi_jsp._jspService(validasi_jsp.java:147)
+		at org.apache.jasper.runtime.HttpJspBase.service(HttpJspBase.java:70)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+		at org.apache.jasper.servlet.JspServletWrapper.service(JspServletWrapper.java:456)
+		at org.apache.jasper.servlet.JspServlet.serviceJspFile(JspServlet.java:380)
+		at org.apache.jasper.servlet.JspServlet.service(JspServlet.java:328)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:205)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:673)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:340)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1744)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61)
+		at java.base/java.lang.Thread.run(Thread.java:1589)
+31-Oct-2023 23:03:36.535 SEVERE [http-nio-8080-exec-10] org.apache.catalina.core.StandardWrapperValve.invoke Servlet.service() for servlet [jsp] in context with path [/projectLogin] threw exception [An exception occurred processing [/validasi.jsp] at line [32]
+
+29:                 response.addCookie(cookie1);
+30:                 cookie2=new Cookie("waktuLogin",waktu.format(waktuLogin));
+31:                 cookie2.setMaxAge(20);
+32:                 response.addCookie(cookie2);
+33:             }else{
+34:                 cookie3=new Cookie("keterangan","User ID atau Password salah");
+35:                 cookie3.setMaxAge(15);
+
+
+Stacktrace:] with root cause
+	java.lang.IllegalArgumentException: An invalid character [32] was present in the Cookie value
+		at org.apache.tomcat.util.http.Rfc6265CookieProcessor.validateCookieValue(Rfc6265CookieProcessor.java:220)
+		at org.apache.tomcat.util.http.Rfc6265CookieProcessor.generateHeader(Rfc6265CookieProcessor.java:118)
+		at org.apache.catalina.connector.Response.generateCookieString(Response.java:947)
+		at org.apache.catalina.connector.Response.addCookie(Response.java:903)
+		at org.apache.catalina.connector.ResponseFacade.addCookie(ResponseFacade.java:302)
+		at org.apache.jsp.validasi_jsp._jspService(validasi_jsp.java:149)
+		at org.apache.jasper.runtime.HttpJspBase.service(HttpJspBase.java:70)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+		at org.apache.jasper.servlet.JspServletWrapper.service(JspServletWrapper.java:456)
+		at org.apache.jasper.servlet.JspServlet.serviceJspFile(JspServlet.java:380)
+		at org.apache.jasper.servlet.JspServlet.service(JspServlet.java:328)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:205)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:673)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:340)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1744)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61)
+		at java.base/java.lang.Thread.run(Thread.java:1589)
+31-Oct-2023 23:14:33.398 SEVERE [http-nio-8080-exec-8] org.apache.catalina.core.StandardWrapperValve.invoke Servlet.service() for servlet [jsp] in context with path [/projectLogin] threw exception [An exception occurred processing [/validasi.jsp] at line [31]
+
+28:                     response.addCookie(cookie);
+29:                     cookie=new Cookie("waktuLogin",waktu.format(waktuLogin));
+30:                     cookie.setMaxAge(20);
+31:                     response.addCookie(cookie);
+32:                 }else{
+33:                     cookie=new Cookie("keterangan","User ID atau Password salah");
+34:                     cookie.setMaxAge(15);
+
+
+Stacktrace:] with root cause
+	java.lang.IllegalArgumentException: An invalid character [32] was present in the Cookie value
+		at org.apache.tomcat.util.http.Rfc6265CookieProcessor.validateCookieValue(Rfc6265CookieProcessor.java:220)
+		at org.apache.tomcat.util.http.Rfc6265CookieProcessor.generateHeader(Rfc6265CookieProcessor.java:118)
+		at org.apache.catalina.connector.Response.generateCookieString(Response.java:947)
+		at org.apache.catalina.connector.Response.addCookie(Response.java:903)
+		at org.apache.catalina.connector.ResponseFacade.addCookie(ResponseFacade.java:302)
+		at org.apache.jsp.validasi_jsp._jspService(validasi_jsp.java:148)
+		at org.apache.jasper.runtime.HttpJspBase.service(HttpJspBase.java:70)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+		at org.apache.jasper.servlet.JspServletWrapper.service(JspServletWrapper.java:456)
+		at org.apache.jasper.servlet.JspServlet.serviceJspFile(JspServlet.java:380)
+		at org.apache.jasper.servlet.JspServlet.service(JspServlet.java:328)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:205)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:673)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:340)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1744)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61)
+		at java.base/java.lang.Thread.run(Thread.java:1589)
+31-Oct-2023 23:16:23.979 SEVERE [http-nio-8080-exec-9] org.apache.catalina.core.StandardWrapperValve.invoke Servlet.service() for servlet [jsp] in context with path [/projectLogin] threw exception [An exception occurred processing [/validasi.jsp] at line [32]
+
+29:                     response.addCookie(cookie);
+30:                     cookie=new Cookie("waktuLogin",waktu.format(waktuLogin));
+31:                     cookie.setMaxAge(20);
+32:                     response.addCookie(cookie);
+33:                 }else{
+34:                     cookie=new Cookie("keterangan","User ID atau Password salah");
+35:                     cookie.setMaxAge(15);
+
+
+Stacktrace:] with root cause
+	java.lang.IllegalArgumentException: An invalid character [32] was present in the Cookie value
+		at org.apache.tomcat.util.http.Rfc6265CookieProcessor.validateCookieValue(Rfc6265CookieProcessor.java:220)
+		at org.apache.tomcat.util.http.Rfc6265CookieProcessor.generateHeader(Rfc6265CookieProcessor.java:118)
+		at org.apache.catalina.connector.Response.generateCookieString(Response.java:947)
+		at org.apache.catalina.connector.Response.addCookie(Response.java:903)
+		at org.apache.catalina.connector.ResponseFacade.addCookie(ResponseFacade.java:302)
+		at org.apache.jsp.validasi_jsp._jspService(validasi_jsp.java:149)
+		at org.apache.jasper.runtime.HttpJspBase.service(HttpJspBase.java:70)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+		at org.apache.jasper.servlet.JspServletWrapper.service(JspServletWrapper.java:456)
+		at org.apache.jasper.servlet.JspServlet.serviceJspFile(JspServlet.java:380)
+		at org.apache.jasper.servlet.JspServlet.service(JspServlet.java:328)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:205)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:673)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:340)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1744)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61)
+		at java.base/java.lang.Thread.run(Thread.java:1589)
+31-Oct-2023 23:19:47.035 SEVERE [http-nio-8080-exec-10] org.apache.catalina.core.StandardWrapperValve.invoke Servlet.service() for servlet [jsp] in context with path [/projectLogin] threw exception [Unable to compile class for JSP: 
+
+An error occurred at line: [31] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved to a variable
+28:                     Cookie cookie2 = new Cookie("waktuLogin",waktu.format(waktuLogin));
+29:                     response.addCookie(cookie2);
+30:                 }else{
+31:                     cookie=new Cookie("keterangan","User ID atau Password salah");
+32:                     cookie.setMaxAge(15);
+33:                     response.addCookie(cookie);
+34:                 }
+
+
+An error occurred at line: [32] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved
+29:                     response.addCookie(cookie2);
+30:                 }else{
+31:                     cookie=new Cookie("keterangan","User ID atau Password salah");
+32:                     cookie.setMaxAge(15);
+33:                     response.addCookie(cookie);
+34:                 }
+35:             }finally{
+
+
+An error occurred at line: [33] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved to a variable
+30:                 }else{
+31:                     cookie=new Cookie("keterangan","User ID atau Password salah");
+32:                     cookie.setMaxAge(15);
+33:                     response.addCookie(cookie);
+34:                 }
+35:             }finally{
+36:                 response.sendRedirect("index.jsp");
+
+
+Stacktrace:] with root cause
+	org.apache.jasper.JasperException: Unable to compile class for JSP: 
+
+An error occurred at line: [31] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved to a variable
+28:                     Cookie cookie2 = new Cookie("waktuLogin",waktu.format(waktuLogin));
+29:                     response.addCookie(cookie2);
+30:                 }else{
+31:                     cookie=new Cookie("keterangan","User ID atau Password salah");
+32:                     cookie.setMaxAge(15);
+33:                     response.addCookie(cookie);
+34:                 }
+
+
+An error occurred at line: [32] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved
+29:                     response.addCookie(cookie2);
+30:                 }else{
+31:                     cookie=new Cookie("keterangan","User ID atau Password salah");
+32:                     cookie.setMaxAge(15);
+33:                     response.addCookie(cookie);
+34:                 }
+35:             }finally{
+
+
+An error occurred at line: [33] in the jsp file: [/validasi.jsp]
+cookie cannot be resolved to a variable
+30:                 }else{
+31:                     cookie=new Cookie("keterangan","User ID atau Password salah");
+32:                     cookie.setMaxAge(15);
+33:                     response.addCookie(cookie);
+34:                 }
+35:             }finally{
+36:                 response.sendRedirect("index.jsp");
+
+
+Stacktrace:
+		at org.apache.jasper.compiler.DefaultErrorHandler.javacError(DefaultErrorHandler.java:102)
+		at org.apache.jasper.compiler.ErrorDispatcher.javacError(ErrorDispatcher.java:214)
+		at org.apache.jasper.compiler.JDTCompiler.generateClass(JDTCompiler.java:513)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:402)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:372)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:356)
+		at org.apache.jasper.JspCompilationContext.compile(JspCompilationContext.java:603)
+		at org.apache.jasper.servlet.JspServletWrapper.service(JspServletWrapper.java:396)
+		at org.apache.jasper.servlet.JspServlet.serviceJspFile(JspServlet.java:380)
+		at org.apache.jasper.servlet.JspServlet.service(JspServlet.java:328)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:205)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:673)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:340)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1744)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61)
+		at java.base/java.lang.Thread.run(Thread.java:1589)
+31-Oct-2023 23:20:53.668 SEVERE [http-nio-8080-exec-10] org.apache.catalina.core.StandardWrapperValve.invoke Servlet.service() for servlet [jsp] in context with path [/projectLogin] threw exception [An exception occurred processing [/validasi.jsp] at line [29]
+
+26:                     Cookie cookie1 = new Cookie("nama","Administrator");
+27:                     response.addCookie(cookie1);
+28:                     Cookie cookie2 = new Cookie("waktuLogin",waktu.format(waktuLogin));
+29:                     response.addCookie(cookie2);
+30:                 }else{
+31:                     Cookie cookie3 = new Cookie("keterangan","User ID atau Password salah");
+32:                     response.addCookie(cookie3);
+
+
+Stacktrace:] with root cause
+	java.lang.IllegalArgumentException: An invalid character [32] was present in the Cookie value
+		at org.apache.tomcat.util.http.Rfc6265CookieProcessor.validateCookieValue(Rfc6265CookieProcessor.java:220)
+		at org.apache.tomcat.util.http.Rfc6265CookieProcessor.generateHeader(Rfc6265CookieProcessor.java:118)
+		at org.apache.catalina.connector.Response.generateCookieString(Response.java:947)
+		at org.apache.catalina.connector.Response.addCookie(Response.java:903)
+		at org.apache.catalina.connector.ResponseFacade.addCookie(ResponseFacade.java:302)
+		at org.apache.jsp.validasi_jsp._jspService(validasi_jsp.java:146)
+		at org.apache.jasper.runtime.HttpJspBase.service(HttpJspBase.java:70)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+		at org.apache.jasper.servlet.JspServletWrapper.service(JspServletWrapper.java:456)
+		at org.apache.jasper.servlet.JspServlet.serviceJspFile(JspServlet.java:380)
+		at org.apache.jasper.servlet.JspServlet.service(JspServlet.java:328)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:205)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:673)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:340)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1744)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61)
+		at java.base/java.lang.Thread.run(Thread.java:1589)
+31-Oct-2023 23:23:54.304 SEVERE [http-nio-8080-exec-8] org.apache.catalina.core.StandardWrapperValve.invoke Servlet.service() for servlet [jsp] in context with path [/projectLogin] threw exception [An exception occurred processing [/validasi.jsp] at line [29]
+
+26:                     Cookie cookie1 = new Cookie("nama","Administrator");
+27:                     response.addCookie(cookie1);
+28:                     Cookie cookie2 = new Cookie("waktuLogin",waktu.format(waktuLogin).toString());
+29:                     response.addCookie(cookie2);
+30:                 }else{
+31:                     Cookie cookie3 = new Cookie("keterangan","User ID atau Password salah");
+32:                     response.addCookie(cookie3);
+
+
+Stacktrace:] with root cause
+	java.lang.IllegalArgumentException: An invalid character [32] was present in the Cookie value
+		at org.apache.tomcat.util.http.Rfc6265CookieProcessor.validateCookieValue(Rfc6265CookieProcessor.java:220)
+		at org.apache.tomcat.util.http.Rfc6265CookieProcessor.generateHeader(Rfc6265CookieProcessor.java:118)
+		at org.apache.catalina.connector.Response.generateCookieString(Response.java:947)
+		at org.apache.catalina.connector.Response.addCookie(Response.java:903)
+		at org.apache.catalina.connector.ResponseFacade.addCookie(ResponseFacade.java:302)
+		at org.apache.jsp.validasi_jsp._jspService(validasi_jsp.java:146)
+		at org.apache.jasper.runtime.HttpJspBase.service(HttpJspBase.java:70)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+		at org.apache.jasper.servlet.JspServletWrapper.service(JspServletWrapper.java:456)
+		at org.apache.jasper.servlet.JspServlet.serviceJspFile(JspServlet.java:380)
+		at org.apache.jasper.servlet.JspServlet.service(JspServlet.java:328)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:205)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:673)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:340)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1744)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61)
+		at java.base/java.lang.Thread.run(Thread.java:1589)
+31-Oct-2023 23:27:13.816 SEVERE [http-nio-8080-exec-5] org.apache.catalina.core.StandardWrapperValve.invoke Servlet.service() for servlet [jsp] in context with path [/projectLogin] threw exception [Unable to compile class for JSP: 
+
+An error occurred at line: [28] in the jsp file: [/validasi.jsp]
+URLEncoder cannot be resolved
+25:                     session.setMaxInactiveInterval(20);
+26:                     Cookie cookie1 = new Cookie("nama","Administrator");
+27:                     response.addCookie(cookie1);
+28:                     Cookie cookie2 = new Cookie("waktuLogin",URLEncoder.encode(waktu.format(waktuLogin), "UTF-8"));
+29:                     response.addCookie(cookie2);
+30:                 }else{
+31:                     Cookie cookie3 = new Cookie("keterangan","User ID atau Password salah");
+
+
+Stacktrace:] with root cause
+	org.apache.jasper.JasperException: Unable to compile class for JSP: 
+
+An error occurred at line: [28] in the jsp file: [/validasi.jsp]
+URLEncoder cannot be resolved
+25:                     session.setMaxInactiveInterval(20);
+26:                     Cookie cookie1 = new Cookie("nama","Administrator");
+27:                     response.addCookie(cookie1);
+28:                     Cookie cookie2 = new Cookie("waktuLogin",URLEncoder.encode(waktu.format(waktuLogin), "UTF-8"));
+29:                     response.addCookie(cookie2);
+30:                 }else{
+31:                     Cookie cookie3 = new Cookie("keterangan","User ID atau Password salah");
+
+
+Stacktrace:
+		at org.apache.jasper.compiler.DefaultErrorHandler.javacError(DefaultErrorHandler.java:102)
+		at org.apache.jasper.compiler.ErrorDispatcher.javacError(ErrorDispatcher.java:214)
+		at org.apache.jasper.compiler.JDTCompiler.generateClass(JDTCompiler.java:513)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:402)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:372)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:356)
+		at org.apache.jasper.JspCompilationContext.compile(JspCompilationContext.java:603)
+		at org.apache.jasper.servlet.JspServletWrapper.service(JspServletWrapper.java:396)
+		at org.apache.jasper.servlet.JspServlet.serviceJspFile(JspServlet.java:380)
+		at org.apache.jasper.servlet.JspServlet.service(JspServlet.java:328)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:205)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:673)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:340)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1744)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61)
+		at java.base/java.lang.Thread.run(Thread.java:1589)
+31-Oct-2023 23:31:21.423 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextDestroyed()
+31-Oct-2023 23:31:21.423 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextDestroyed()
+31-Oct-2023 23:31:26.314 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextInitialized()
+31-Oct-2023 23:31:26.314 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextInitialized()
+31-Oct-2023 23:31:26.317 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: attributeAdded('StockTicker', 'async.Stockticker@1c98290c')
+31-Oct-2023 23:32:26.748 SEVERE [http-nio-8080-exec-11] org.apache.catalina.core.StandardWrapperValve.invoke Servlet.service() for servlet [jsp] in context with path [/projectLogin] threw exception [An exception occurred processing [/validasi.jsp] at line [29]
+
+26:                     Cookie cookie1 = new Cookie("nama","Administrator");
+27:                     response.addCookie(cookie1);
+28:                     Cookie cookie2 = new Cookie("waktuLogin",waktu.format(waktuLogin));
+29:                     response.addCookie(cookie2);
+30:                 }else{
+31:                     Cookie cookie3 = new Cookie("keterangan","User ID atau Password salah");
+32:                     response.addCookie(cookie3);
+
+
+Stacktrace:] with root cause
+	java.lang.IllegalArgumentException: An invalid character [32] was present in the Cookie value
+		at org.apache.tomcat.util.http.Rfc6265CookieProcessor.validateCookieValue(Rfc6265CookieProcessor.java:220)
+		at org.apache.tomcat.util.http.Rfc6265CookieProcessor.generateHeader(Rfc6265CookieProcessor.java:118)
+		at org.apache.catalina.connector.Response.generateCookieString(Response.java:947)
+		at org.apache.catalina.connector.Response.addCookie(Response.java:903)
+		at org.apache.catalina.connector.ResponseFacade.addCookie(ResponseFacade.java:302)
+		at org.apache.jsp.validasi_jsp._jspService(validasi_jsp.java:146)
+		at org.apache.jasper.runtime.HttpJspBase.service(HttpJspBase.java:70)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+		at org.apache.jasper.servlet.JspServletWrapper.service(JspServletWrapper.java:456)
+		at org.apache.jasper.servlet.JspServlet.serviceJspFile(JspServlet.java:380)
+		at org.apache.jasper.servlet.JspServlet.service(JspServlet.java:328)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:205)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:673)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:340)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1744)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61)
+		at java.base/java.lang.Thread.run(Thread.java:1589)
+31-Oct-2023 23:42:57.061 SEVERE [http-nio-8080-exec-22] org.apache.catalina.core.StandardWrapperValve.invoke Servlet.service() for servlet [jsp] in context with path [/projectLogin] threw exception [An exception occurred processing [/validasi.jsp] at line [34]
+
+31:             }else{
+32:                 cookie=new Cookie("keterangan","User ID atau Password salah");
+33:                 cookie.setMaxAge(15);
+34:                 response.addCookie(cookie);
+35:             }
+36:             response.sendRedirect("index.jsp");
+37:         %>
+
+
+Stacktrace:] with root cause
+	java.lang.IllegalArgumentException: An invalid character [32] was present in the Cookie value
+		at org.apache.tomcat.util.http.Rfc6265CookieProcessor.validateCookieValue(Rfc6265CookieProcessor.java:220)
+		at org.apache.tomcat.util.http.Rfc6265CookieProcessor.generateHeader(Rfc6265CookieProcessor.java:118)
+		at org.apache.catalina.connector.Response.generateCookieString(Response.java:947)
+		at org.apache.catalina.connector.Response.addCookie(Response.java:903)
+		at org.apache.catalina.connector.ResponseFacade.addCookie(ResponseFacade.java:302)
+		at org.apache.jsp.validasi_jsp._jspService(validasi_jsp.java:151)
+		at org.apache.jasper.runtime.HttpJspBase.service(HttpJspBase.java:70)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+		at org.apache.jasper.servlet.JspServletWrapper.service(JspServletWrapper.java:456)
+		at org.apache.jasper.servlet.JspServlet.serviceJspFile(JspServlet.java:380)
+		at org.apache.jasper.servlet.JspServlet.service(JspServlet.java:328)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:205)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:673)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:340)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1744)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61)
+		at java.base/java.lang.Thread.run(Thread.java:1589)
+31-Oct-2023 23:44:13.505 SEVERE [http-nio-8080-exec-28] org.apache.catalina.core.StandardWrapperValve.invoke Servlet.service() for servlet [jsp] in context with path [/projectLogin] threw exception [Unable to compile class for JSP: 
+
+An error occurred at line: [32] in the jsp file: [/validasi.jsp]
+Syntax error on token "catch", finally expected
+29:                     cookie=new Cookie("waktuLogin",waktu.format(waktuLogin));
+30:                     cookie.setMaxAge(20);
+31:                     response.addCookie(cookie);
+32:                 }catch{
+33:                     System.out.print("disini salah");
+34:                 }
+35:             }else{
+
+
+Stacktrace:] with root cause
+	org.apache.jasper.JasperException: Unable to compile class for JSP: 
+
+An error occurred at line: [32] in the jsp file: [/validasi.jsp]
+Syntax error on token "catch", finally expected
+29:                     cookie=new Cookie("waktuLogin",waktu.format(waktuLogin));
+30:                     cookie.setMaxAge(20);
+31:                     response.addCookie(cookie);
+32:                 }catch{
+33:                     System.out.print("disini salah");
+34:                 }
+35:             }else{
+
+
+Stacktrace:
+		at org.apache.jasper.compiler.DefaultErrorHandler.javacError(DefaultErrorHandler.java:102)
+		at org.apache.jasper.compiler.ErrorDispatcher.javacError(ErrorDispatcher.java:214)
+		at org.apache.jasper.compiler.JDTCompiler.generateClass(JDTCompiler.java:513)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:402)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:372)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:356)
+		at org.apache.jasper.JspCompilationContext.compile(JspCompilationContext.java:603)
+		at org.apache.jasper.servlet.JspServletWrapper.service(JspServletWrapper.java:396)
+		at org.apache.jasper.servlet.JspServlet.serviceJspFile(JspServlet.java:380)
+		at org.apache.jasper.servlet.JspServlet.service(JspServlet.java:328)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:205)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:673)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:340)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1744)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61)
+		at java.base/java.lang.Thread.run(Thread.java:1589)
+31-Oct-2023 23:45:00.769 SEVERE [http-nio-8080-exec-24] org.apache.catalina.core.StandardWrapperValve.invoke Servlet.service() for servlet [jsp] in context with path [/projectLogin] threw exception [An exception occurred processing [/validasi.jsp] at line [30]
+
+27:                 response.addCookie(cookie);
+28:                 cookie=new Cookie("waktuLogin",waktu.format(waktuLogin));
+29:                 cookie.setMaxAge(20);
+30:                 response.addCookie(cookie);
+31:             }else{
+32:                 cookie=new Cookie("keterangan","User ID atau Password salah");
+33:                 cookie.setMaxAge(15);
+
+
+Stacktrace:] with root cause
+	java.lang.IllegalArgumentException: An invalid character [32] was present in the Cookie value
+		at org.apache.tomcat.util.http.Rfc6265CookieProcessor.validateCookieValue(Rfc6265CookieProcessor.java:220)
+		at org.apache.tomcat.util.http.Rfc6265CookieProcessor.generateHeader(Rfc6265CookieProcessor.java:118)
+		at org.apache.catalina.connector.Response.generateCookieString(Response.java:947)
+		at org.apache.catalina.connector.Response.addCookie(Response.java:903)
+		at org.apache.catalina.connector.ResponseFacade.addCookie(ResponseFacade.java:302)
+		at org.apache.jsp.validasi_jsp._jspService(validasi_jsp.java:147)
+		at org.apache.jasper.runtime.HttpJspBase.service(HttpJspBase.java:70)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+		at org.apache.jasper.servlet.JspServletWrapper.service(JspServletWrapper.java:456)
+		at org.apache.jasper.servlet.JspServlet.serviceJspFile(JspServlet.java:380)
+		at org.apache.jasper.servlet.JspServlet.service(JspServlet.java:328)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:205)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:673)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:340)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1744)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61)
+		at java.base/java.lang.Thread.run(Thread.java:1589)
+31-Oct-2023 23:46:24.638 SEVERE [http-nio-8080-exec-27] org.apache.catalina.core.StandardWrapperValve.invoke Servlet.service() for servlet [jsp] in context with path [/projectLogin] threw exception [An exception occurred processing [/validasi.jsp] at line [30]
+
+27:                 response.addCookie(cookie);
+28:                 cookie=new Cookie("waktuLogin",waktu.format(waktuLogin));
+29:                 cookie.setMaxAge(20);
+30:                 response.addCookie(cookie);
+31:             }else{
+32:                 cookie=new Cookie("keterangan","User ID atau Password salah");
+33:                 cookie.setMaxAge(15);
+
+
+Stacktrace:] with root cause
+	java.lang.IllegalArgumentException: An invalid character [59] was present in the Cookie value
+		at org.apache.tomcat.util.http.Rfc6265CookieProcessor.validateCookieValue(Rfc6265CookieProcessor.java:220)
+		at org.apache.tomcat.util.http.Rfc6265CookieProcessor.generateHeader(Rfc6265CookieProcessor.java:118)
+		at org.apache.catalina.connector.Response.generateCookieString(Response.java:947)
+		at org.apache.catalina.connector.Response.addCookie(Response.java:903)
+		at org.apache.catalina.connector.ResponseFacade.addCookie(ResponseFacade.java:302)
+		at org.apache.jsp.validasi_jsp._jspService(validasi_jsp.java:147)
+		at org.apache.jasper.runtime.HttpJspBase.service(HttpJspBase.java:70)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+		at org.apache.jasper.servlet.JspServletWrapper.service(JspServletWrapper.java:456)
+		at org.apache.jasper.servlet.JspServlet.serviceJspFile(JspServlet.java:380)
+		at org.apache.jasper.servlet.JspServlet.service(JspServlet.java:328)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:205)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:673)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:340)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1744)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61)
+		at java.base/java.lang.Thread.run(Thread.java:1589)
+31-Oct-2023 23:49:39.021 SEVERE [http-nio-8080-exec-27] org.apache.catalina.core.StandardWrapperValve.invoke Servlet.service() for servlet [jsp] in context with path [/projectLogin] threw exception [An exception occurred processing [/validasi.jsp] at line [34]
+
+31:             }else{
+32:                 cookie=new Cookie("keterangan","User ID atau Password salah");
+33:                 cookie.setMaxAge(15);
+34:                 response.addCookie(cookie);
+35:             }
+36:             response.sendRedirect("index.jsp");
+37:         %>
+
+
+Stacktrace:] with root cause
+	java.lang.IllegalArgumentException: An invalid character [32] was present in the Cookie value
+		at org.apache.tomcat.util.http.Rfc6265CookieProcessor.validateCookieValue(Rfc6265CookieProcessor.java:220)
+		at org.apache.tomcat.util.http.Rfc6265CookieProcessor.generateHeader(Rfc6265CookieProcessor.java:118)
+		at org.apache.catalina.connector.Response.generateCookieString(Response.java:947)
+		at org.apache.catalina.connector.Response.addCookie(Response.java:903)
+		at org.apache.catalina.connector.ResponseFacade.addCookie(ResponseFacade.java:302)
+		at org.apache.jsp.validasi_jsp._jspService(validasi_jsp.java:151)
+		at org.apache.jasper.runtime.HttpJspBase.service(HttpJspBase.java:70)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+		at org.apache.jasper.servlet.JspServletWrapper.service(JspServletWrapper.java:456)
+		at org.apache.jasper.servlet.JspServlet.serviceJspFile(JspServlet.java:380)
+		at org.apache.jasper.servlet.JspServlet.service(JspServlet.java:328)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:205)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:673)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:340)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1744)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61)
+		at java.base/java.lang.Thread.run(Thread.java:1589)
+31-Oct-2023 23:52:13.220 SEVERE [http-nio-8080-exec-21] org.apache.catalina.core.StandardWrapperValve.invoke Servlet.service() for servlet [jsp] in context with path [/projectLogin] threw exception [Unable to compile class for JSP: 
+
+An error occurred at line: [32] in the jsp file: [/validasi.jsp]
+URLEncoder cannot be resolved
+29:                 cookie.setMaxAge(20);
+30:                 response.addCookie(cookie);
+31:             }else{
+32:                 String nilaiCookieTerkodekan = URLEncoder.encode("User ID atau Password salah", "UTF-8");
+33:                 cookie=new Cookie("keterangan",nilaiCookieTerkodekan);
+34:                 cookie.setMaxAge(15);
+35:                 response.addCookie(cookie);
+
+
+Stacktrace:] with root cause
+	org.apache.jasper.JasperException: Unable to compile class for JSP: 
+
+An error occurred at line: [32] in the jsp file: [/validasi.jsp]
+URLEncoder cannot be resolved
+29:                 cookie.setMaxAge(20);
+30:                 response.addCookie(cookie);
+31:             }else{
+32:                 String nilaiCookieTerkodekan = URLEncoder.encode("User ID atau Password salah", "UTF-8");
+33:                 cookie=new Cookie("keterangan",nilaiCookieTerkodekan);
+34:                 cookie.setMaxAge(15);
+35:                 response.addCookie(cookie);
+
+
+Stacktrace:
+		at org.apache.jasper.compiler.DefaultErrorHandler.javacError(DefaultErrorHandler.java:102)
+		at org.apache.jasper.compiler.ErrorDispatcher.javacError(ErrorDispatcher.java:214)
+		at org.apache.jasper.compiler.JDTCompiler.generateClass(JDTCompiler.java:513)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:402)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:372)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:356)
+		at org.apache.jasper.JspCompilationContext.compile(JspCompilationContext.java:603)
+		at org.apache.jasper.servlet.JspServletWrapper.service(JspServletWrapper.java:396)
+		at org.apache.jasper.servlet.JspServlet.serviceJspFile(JspServlet.java:380)
+		at org.apache.jasper.servlet.JspServlet.service(JspServlet.java:328)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:205)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:673)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:340)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1744)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61)
+		at java.base/java.lang.Thread.run(Thread.java:1589)

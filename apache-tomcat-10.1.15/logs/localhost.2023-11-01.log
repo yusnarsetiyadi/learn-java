@@ -1,0 +1,849 @@
+01-Nov-2023 00:20:41.681 SEVERE [http-nio-8080-exec-19] org.apache.catalina.core.StandardWrapperValve.invoke Servlet.service() for servlet [jsp] in context with path [/projectLogin] threw exception [Unable to compile class for JSP: 
+
+An error occurred at line: [53] in the jsp file: [/index.jsp]
+Syntax error on token "else", delete this token
+50:                 </tr>
+51:             </table>
+52:         </form>
+53:         <% } else{
+54:         %>
+55:         <h2>ANDA GAGAL LOGIN</h2>
+56:         <% 
+
+
+An error occurred at line: [57] in the jsp file: [/index.jsp]
+cookies cannot be resolved to a variable
+54:         %>
+55:         <h2>ANDA GAGAL LOGIN</h2>
+56:         <% 
+57:             if ((cookies!=null)&&(cookies.length>0)){
+58:                 for (int i=0;i<cookies.length;i++){
+59:         %>        
+60:                     Data cookie ke-<%=i %> nama: <%=cookies[i].getName() %><br>
+
+
+An error occurred at line: [57] in the jsp file: [/index.jsp]
+cookies.length cannot be resolved to a type
+54:         %>
+55:         <h2>ANDA GAGAL LOGIN</h2>
+56:         <% 
+57:             if ((cookies!=null)&&(cookies.length>0)){
+58:                 for (int i=0;i<cookies.length;i++){
+59:         %>        
+60:                     Data cookie ke-<%=i %> nama: <%=cookies[i].getName() %><br>
+
+
+An error occurred at line: [58] in the jsp file: [/index.jsp]
+cookies.length cannot be resolved to a type
+55:         <h2>ANDA GAGAL LOGIN</h2>
+56:         <% 
+57:             if ((cookies!=null)&&(cookies.length>0)){
+58:                 for (int i=0;i<cookies.length;i++){
+59:         %>        
+60:                     Data cookie ke-<%=i %> nama: <%=cookies[i].getName() %><br>
+61:                     Data cookie ke-<%=i %> data: <%=cookies[i].getValue() %><br>
+
+
+An error occurred at line: [60] in the jsp file: [/index.jsp]
+cookies cannot be resolved to a variable
+57:             if ((cookies!=null)&&(cookies.length>0)){
+58:                 for (int i=0;i<cookies.length;i++){
+59:         %>        
+60:                     Data cookie ke-<%=i %> nama: <%=cookies[i].getName() %><br>
+61:                     Data cookie ke-<%=i %> data: <%=cookies[i].getValue() %><br>
+62:         <%            
+63:                 }
+
+
+An error occurred at line: [61] in the jsp file: [/index.jsp]
+cookies cannot be resolved to a variable
+58:                 for (int i=0;i<cookies.length;i++){
+59:         %>        
+60:                     Data cookie ke-<%=i %> nama: <%=cookies[i].getName() %><br>
+61:                     Data cookie ke-<%=i %> data: <%=cookies[i].getValue() %><br>
+62:         <%            
+63:                 }
+64:             }
+
+
+An error occurred at line: [210] in the generated java file: [C:\Java\apache-tomcat-10.1.15\work\Catalina\localhost\projectLogin\org\apache\jsp\index_jsp.java]
+Syntax error, insert "}" to complete Block
+
+An error occurred at line: [227] in the generated java file: [C:\Java\apache-tomcat-10.1.15\work\Catalina\localhost\projectLogin\org\apache\jsp\index_jsp.java]
+Syntax error on token "}", delete this token
+
+An error occurred at line: [228] in the generated java file: [C:\Java\apache-tomcat-10.1.15\work\Catalina\localhost\projectLogin\org\apache\jsp\index_jsp.java]
+Syntax error, insert "}" to complete ClassBody
+
+Stacktrace:] with root cause
+	org.apache.jasper.JasperException: Unable to compile class for JSP: 
+
+An error occurred at line: [53] in the jsp file: [/index.jsp]
+Syntax error on token "else", delete this token
+50:                 </tr>
+51:             </table>
+52:         </form>
+53:         <% } else{
+54:         %>
+55:         <h2>ANDA GAGAL LOGIN</h2>
+56:         <% 
+
+
+An error occurred at line: [57] in the jsp file: [/index.jsp]
+cookies cannot be resolved to a variable
+54:         %>
+55:         <h2>ANDA GAGAL LOGIN</h2>
+56:         <% 
+57:             if ((cookies!=null)&&(cookies.length>0)){
+58:                 for (int i=0;i<cookies.length;i++){
+59:         %>        
+60:                     Data cookie ke-<%=i %> nama: <%=cookies[i].getName() %><br>
+
+
+An error occurred at line: [57] in the jsp file: [/index.jsp]
+cookies.length cannot be resolved to a type
+54:         %>
+55:         <h2>ANDA GAGAL LOGIN</h2>
+56:         <% 
+57:             if ((cookies!=null)&&(cookies.length>0)){
+58:                 for (int i=0;i<cookies.length;i++){
+59:         %>        
+60:                     Data cookie ke-<%=i %> nama: <%=cookies[i].getName() %><br>
+
+
+An error occurred at line: [58] in the jsp file: [/index.jsp]
+cookies.length cannot be resolved to a type
+55:         <h2>ANDA GAGAL LOGIN</h2>
+56:         <% 
+57:             if ((cookies!=null)&&(cookies.length>0)){
+58:                 for (int i=0;i<cookies.length;i++){
+59:         %>        
+60:                     Data cookie ke-<%=i %> nama: <%=cookies[i].getName() %><br>
+61:                     Data cookie ke-<%=i %> data: <%=cookies[i].getValue() %><br>
+
+
+An error occurred at line: [60] in the jsp file: [/index.jsp]
+cookies cannot be resolved to a variable
+57:             if ((cookies!=null)&&(cookies.length>0)){
+58:                 for (int i=0;i<cookies.length;i++){
+59:         %>        
+60:                     Data cookie ke-<%=i %> nama: <%=cookies[i].getName() %><br>
+61:                     Data cookie ke-<%=i %> data: <%=cookies[i].getValue() %><br>
+62:         <%            
+63:                 }
+
+
+An error occurred at line: [61] in the jsp file: [/index.jsp]
+cookies cannot be resolved to a variable
+58:                 for (int i=0;i<cookies.length;i++){
+59:         %>        
+60:                     Data cookie ke-<%=i %> nama: <%=cookies[i].getName() %><br>
+61:                     Data cookie ke-<%=i %> data: <%=cookies[i].getValue() %><br>
+62:         <%            
+63:                 }
+64:             }
+
+
+An error occurred at line: [210] in the generated java file: [C:\Java\apache-tomcat-10.1.15\work\Catalina\localhost\projectLogin\org\apache\jsp\index_jsp.java]
+Syntax error, insert "}" to complete Block
+
+An error occurred at line: [227] in the generated java file: [C:\Java\apache-tomcat-10.1.15\work\Catalina\localhost\projectLogin\org\apache\jsp\index_jsp.java]
+Syntax error on token "}", delete this token
+
+An error occurred at line: [228] in the generated java file: [C:\Java\apache-tomcat-10.1.15\work\Catalina\localhost\projectLogin\org\apache\jsp\index_jsp.java]
+Syntax error, insert "}" to complete ClassBody
+
+Stacktrace:
+		at org.apache.jasper.compiler.DefaultErrorHandler.javacError(DefaultErrorHandler.java:102)
+		at org.apache.jasper.compiler.ErrorDispatcher.javacError(ErrorDispatcher.java:214)
+		at org.apache.jasper.compiler.JDTCompiler.generateClass(JDTCompiler.java:513)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:402)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:372)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:356)
+		at org.apache.jasper.JspCompilationContext.compile(JspCompilationContext.java:603)
+		at org.apache.jasper.servlet.JspServletWrapper.service(JspServletWrapper.java:396)
+		at org.apache.jasper.servlet.JspServlet.serviceJspFile(JspServlet.java:380)
+		at org.apache.jasper.servlet.JspServlet.service(JspServlet.java:328)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:205)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:673)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:340)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1744)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61)
+		at java.base/java.lang.Thread.run(Thread.java:1589)
+01-Nov-2023 00:21:22.922 SEVERE [http-nio-8080-exec-21] org.apache.catalina.core.StandardWrapperValve.invoke Servlet.service() for servlet [jsp] in context with path [/projectLogin] threw exception [Unable to compile class for JSP: 
+
+An error occurred at line: [53] in the jsp file: [/index.jsp]
+Syntax error on token "else", delete this token
+50:                 </tr>
+51:             </table>
+52:         </form>
+53:         <% } else{
+54:         %>
+55:         <h2>ANDA GAGAL LOGIN</h2>
+56:         <% 
+
+
+An error occurred at line: [57] in the jsp file: [/index.jsp]
+cookies cannot be resolved to a variable
+54:         %>
+55:         <h2>ANDA GAGAL LOGIN</h2>
+56:         <% 
+57:             if ((cookies!=null)&&(cookies.length>0)){
+58:                 for (int i=0;i<cookies.length;i++){
+59:         %>        
+60:                     Data cookie ke-<%=i %> nama: <%=cookies[i].getName() %><br>
+
+
+An error occurred at line: [57] in the jsp file: [/index.jsp]
+cookies.length cannot be resolved to a type
+54:         %>
+55:         <h2>ANDA GAGAL LOGIN</h2>
+56:         <% 
+57:             if ((cookies!=null)&&(cookies.length>0)){
+58:                 for (int i=0;i<cookies.length;i++){
+59:         %>        
+60:                     Data cookie ke-<%=i %> nama: <%=cookies[i].getName() %><br>
+
+
+An error occurred at line: [58] in the jsp file: [/index.jsp]
+cookies.length cannot be resolved to a type
+55:         <h2>ANDA GAGAL LOGIN</h2>
+56:         <% 
+57:             if ((cookies!=null)&&(cookies.length>0)){
+58:                 for (int i=0;i<cookies.length;i++){
+59:         %>        
+60:                     Data cookie ke-<%=i %> nama: <%=cookies[i].getName() %><br>
+61:                     Data cookie ke-<%=i %> data: <%=cookies[i].getValue() %><br>
+
+
+An error occurred at line: [60] in the jsp file: [/index.jsp]
+cookies cannot be resolved to a variable
+57:             if ((cookies!=null)&&(cookies.length>0)){
+58:                 for (int i=0;i<cookies.length;i++){
+59:         %>        
+60:                     Data cookie ke-<%=i %> nama: <%=cookies[i].getName() %><br>
+61:                     Data cookie ke-<%=i %> data: <%=cookies[i].getValue() %><br>
+62:         <%            
+63:                 }
+
+
+An error occurred at line: [61] in the jsp file: [/index.jsp]
+cookies cannot be resolved to a variable
+58:                 for (int i=0;i<cookies.length;i++){
+59:         %>        
+60:                     Data cookie ke-<%=i %> nama: <%=cookies[i].getName() %><br>
+61:                     Data cookie ke-<%=i %> data: <%=cookies[i].getValue() %><br>
+62:         <%            
+63:                 }
+64:             }
+
+
+Stacktrace:] with root cause
+	org.apache.jasper.JasperException: Unable to compile class for JSP: 
+
+An error occurred at line: [53] in the jsp file: [/index.jsp]
+Syntax error on token "else", delete this token
+50:                 </tr>
+51:             </table>
+52:         </form>
+53:         <% } else{
+54:         %>
+55:         <h2>ANDA GAGAL LOGIN</h2>
+56:         <% 
+
+
+An error occurred at line: [57] in the jsp file: [/index.jsp]
+cookies cannot be resolved to a variable
+54:         %>
+55:         <h2>ANDA GAGAL LOGIN</h2>
+56:         <% 
+57:             if ((cookies!=null)&&(cookies.length>0)){
+58:                 for (int i=0;i<cookies.length;i++){
+59:         %>        
+60:                     Data cookie ke-<%=i %> nama: <%=cookies[i].getName() %><br>
+
+
+An error occurred at line: [57] in the jsp file: [/index.jsp]
+cookies.length cannot be resolved to a type
+54:         %>
+55:         <h2>ANDA GAGAL LOGIN</h2>
+56:         <% 
+57:             if ((cookies!=null)&&(cookies.length>0)){
+58:                 for (int i=0;i<cookies.length;i++){
+59:         %>        
+60:                     Data cookie ke-<%=i %> nama: <%=cookies[i].getName() %><br>
+
+
+An error occurred at line: [58] in the jsp file: [/index.jsp]
+cookies.length cannot be resolved to a type
+55:         <h2>ANDA GAGAL LOGIN</h2>
+56:         <% 
+57:             if ((cookies!=null)&&(cookies.length>0)){
+58:                 for (int i=0;i<cookies.length;i++){
+59:         %>        
+60:                     Data cookie ke-<%=i %> nama: <%=cookies[i].getName() %><br>
+61:                     Data cookie ke-<%=i %> data: <%=cookies[i].getValue() %><br>
+
+
+An error occurred at line: [60] in the jsp file: [/index.jsp]
+cookies cannot be resolved to a variable
+57:             if ((cookies!=null)&&(cookies.length>0)){
+58:                 for (int i=0;i<cookies.length;i++){
+59:         %>        
+60:                     Data cookie ke-<%=i %> nama: <%=cookies[i].getName() %><br>
+61:                     Data cookie ke-<%=i %> data: <%=cookies[i].getValue() %><br>
+62:         <%            
+63:                 }
+
+
+An error occurred at line: [61] in the jsp file: [/index.jsp]
+cookies cannot be resolved to a variable
+58:                 for (int i=0;i<cookies.length;i++){
+59:         %>        
+60:                     Data cookie ke-<%=i %> nama: <%=cookies[i].getName() %><br>
+61:                     Data cookie ke-<%=i %> data: <%=cookies[i].getValue() %><br>
+62:         <%            
+63:                 }
+64:             }
+
+
+Stacktrace:
+		at org.apache.jasper.compiler.DefaultErrorHandler.javacError(DefaultErrorHandler.java:102)
+		at org.apache.jasper.compiler.ErrorDispatcher.javacError(ErrorDispatcher.java:214)
+		at org.apache.jasper.compiler.JDTCompiler.generateClass(JDTCompiler.java:513)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:402)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:372)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:356)
+		at org.apache.jasper.JspCompilationContext.compile(JspCompilationContext.java:603)
+		at org.apache.jasper.servlet.JspServletWrapper.service(JspServletWrapper.java:396)
+		at org.apache.jasper.servlet.JspServlet.serviceJspFile(JspServlet.java:380)
+		at org.apache.jasper.servlet.JspServlet.service(JspServlet.java:328)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:205)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:673)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:340)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1744)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61)
+		at java.base/java.lang.Thread.run(Thread.java:1589)
+01-Nov-2023 00:22:56.578 SEVERE [http-nio-8080-exec-19] org.apache.catalina.core.StandardWrapperValve.invoke Servlet.service() for servlet [jsp] in context with path [/projectLogin] threw exception [Unable to compile class for JSP: 
+
+An error occurred at line: [54] in the jsp file: [/index.jsp]
+Syntax error on token "else", delete this token
+51:                 </tr>
+52:             </table>
+53:         </form>
+54:         <% } else{
+55:         %>
+56:         <h2>ANDA GAGAL LOGIN</h2>
+57:         <% 
+
+
+Stacktrace:] with root cause
+	org.apache.jasper.JasperException: Unable to compile class for JSP: 
+
+An error occurred at line: [54] in the jsp file: [/index.jsp]
+Syntax error on token "else", delete this token
+51:                 </tr>
+52:             </table>
+53:         </form>
+54:         <% } else{
+55:         %>
+56:         <h2>ANDA GAGAL LOGIN</h2>
+57:         <% 
+
+
+Stacktrace:
+		at org.apache.jasper.compiler.DefaultErrorHandler.javacError(DefaultErrorHandler.java:102)
+		at org.apache.jasper.compiler.ErrorDispatcher.javacError(ErrorDispatcher.java:214)
+		at org.apache.jasper.compiler.JDTCompiler.generateClass(JDTCompiler.java:513)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:402)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:372)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:356)
+		at org.apache.jasper.JspCompilationContext.compile(JspCompilationContext.java:603)
+		at org.apache.jasper.servlet.JspServletWrapper.service(JspServletWrapper.java:396)
+		at org.apache.jasper.servlet.JspServlet.serviceJspFile(JspServlet.java:380)
+		at org.apache.jasper.servlet.JspServlet.service(JspServlet.java:328)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:205)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:673)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:340)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1744)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61)
+		at java.base/java.lang.Thread.run(Thread.java:1589)
+01-Nov-2023 01:06:02.452 SEVERE [http-nio-8080-exec-22] org.apache.catalina.core.StandardWrapperValve.invoke Servlet.service() for servlet [jsp] in context with path [/projectLogin] threw exception [An exception occurred processing [/index.jsp] at line [38]
+
+35:             Password: <%=userPassword %><br>
+36:             Login pada waktu:<%=waktu.format(saatIni)%> tanggal:<%=tanggal.format(saatIni)%><br>
+37:         </div>
+38:         <% }else if (userLogin.equals("")&&cookies[1]==null){ %>
+39:         <form action="validasi.jsp" method="post">
+40:             <table align="center">
+41:                 <tr>
+
+
+Stacktrace:] with root cause
+	java.lang.ArrayIndexOutOfBoundsException: Index 1 out of bounds for length 1
+		at org.apache.jsp.index_jsp._jspService(index_jsp.java:165)
+		at org.apache.jasper.runtime.HttpJspBase.service(HttpJspBase.java:70)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+		at org.apache.jasper.servlet.JspServletWrapper.service(JspServletWrapper.java:456)
+		at org.apache.jasper.servlet.JspServlet.serviceJspFile(JspServlet.java:380)
+		at org.apache.jasper.servlet.JspServlet.service(JspServlet.java:328)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:205)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:673)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:340)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1744)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61)
+		at java.base/java.lang.Thread.run(Thread.java:1589)
+01-Nov-2023 01:08:28.964 SEVERE [http-nio-8080-exec-26] org.apache.catalina.core.StandardWrapperValve.invoke Servlet.service() for servlet [jsp] in context with path [/projectLogin] threw exception [Unable to compile class for JSP: 
+
+An error occurred at line: [38] in the jsp file: [/index.jsp]
+Syntax error, insert ") Statement" to complete IfStatement
+35:             Password: <%=userPassword %><br>
+36:             Login pada waktu:<%=waktu.format(saatIni)%> tanggal:<%=tanggal.format(saatIni)%><br>
+37:         </div>
+38:         <% }else if (userLogin.equals("")&&cookies.length<1{ %>
+39:         <form action="validasi.jsp" method="post">
+40:             <table align="center">
+41:                 <tr>
+
+
+An error occurred at line: [59] in the jsp file: [/index.jsp]
+Syntax error on token "else", delete this token
+56:                 </tr>
+57:             </table>
+58:         </form>
+59:         <%} else{%>
+60:         <h2>ANDA GAGAL LOGIN</h2>
+61:         <% 
+62:             if ((cookies!=null)&&(cookies.length>0)){
+
+
+Stacktrace:] with root cause
+	org.apache.jasper.JasperException: Unable to compile class for JSP: 
+
+An error occurred at line: [38] in the jsp file: [/index.jsp]
+Syntax error, insert ") Statement" to complete IfStatement
+35:             Password: <%=userPassword %><br>
+36:             Login pada waktu:<%=waktu.format(saatIni)%> tanggal:<%=tanggal.format(saatIni)%><br>
+37:         </div>
+38:         <% }else if (userLogin.equals("")&&cookies.length<1{ %>
+39:         <form action="validasi.jsp" method="post">
+40:             <table align="center">
+41:                 <tr>
+
+
+An error occurred at line: [59] in the jsp file: [/index.jsp]
+Syntax error on token "else", delete this token
+56:                 </tr>
+57:             </table>
+58:         </form>
+59:         <%} else{%>
+60:         <h2>ANDA GAGAL LOGIN</h2>
+61:         <% 
+62:             if ((cookies!=null)&&(cookies.length>0)){
+
+
+Stacktrace:
+		at org.apache.jasper.compiler.DefaultErrorHandler.javacError(DefaultErrorHandler.java:102)
+		at org.apache.jasper.compiler.ErrorDispatcher.javacError(ErrorDispatcher.java:214)
+		at org.apache.jasper.compiler.JDTCompiler.generateClass(JDTCompiler.java:513)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:402)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:372)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:356)
+		at org.apache.jasper.JspCompilationContext.compile(JspCompilationContext.java:603)
+		at org.apache.jasper.servlet.JspServletWrapper.service(JspServletWrapper.java:396)
+		at org.apache.jasper.servlet.JspServlet.serviceJspFile(JspServlet.java:380)
+		at org.apache.jasper.servlet.JspServlet.service(JspServlet.java:328)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:205)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:673)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:340)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1744)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61)
+		at java.base/java.lang.Thread.run(Thread.java:1589)
+01-Nov-2023 01:09:32.394 SEVERE [http-nio-8080-exec-19] org.apache.catalina.core.StandardWrapperValve.invoke Servlet.service() for servlet [jsp] in context with path [/projectLogin] threw exception [Unable to compile class for JSP: 
+
+An error occurred at line: [38] in the jsp file: [/index.jsp]
+Syntax error, insert ") Statement" to complete IfStatement
+35:             Password: <%=userPassword %><br>
+36:             Login pada waktu:<%=waktu.format(saatIni)%> tanggal:<%=tanggal.format(saatIni)%><br>
+37:         </div>
+38:         <% }else if (userLogin.equals("")&&cookies.length>0{ %>
+39:         <form action="validasi.jsp" method="post">
+40:             <table align="center">
+41:                 <tr>
+
+
+An error occurred at line: [59] in the jsp file: [/index.jsp]
+Syntax error on token "else", delete this token
+56:                 </tr>
+57:             </table>
+58:         </form>
+59:         <%} else{%>
+60:         <h2>ANDA GAGAL LOGIN</h2>
+61:         <% 
+62:             if ((cookies!=null)&&(cookies.length>0)){
+
+
+Stacktrace:] with root cause
+	org.apache.jasper.JasperException: Unable to compile class for JSP: 
+
+An error occurred at line: [38] in the jsp file: [/index.jsp]
+Syntax error, insert ") Statement" to complete IfStatement
+35:             Password: <%=userPassword %><br>
+36:             Login pada waktu:<%=waktu.format(saatIni)%> tanggal:<%=tanggal.format(saatIni)%><br>
+37:         </div>
+38:         <% }else if (userLogin.equals("")&&cookies.length>0{ %>
+39:         <form action="validasi.jsp" method="post">
+40:             <table align="center">
+41:                 <tr>
+
+
+An error occurred at line: [59] in the jsp file: [/index.jsp]
+Syntax error on token "else", delete this token
+56:                 </tr>
+57:             </table>
+58:         </form>
+59:         <%} else{%>
+60:         <h2>ANDA GAGAL LOGIN</h2>
+61:         <% 
+62:             if ((cookies!=null)&&(cookies.length>0)){
+
+
+Stacktrace:
+		at org.apache.jasper.compiler.DefaultErrorHandler.javacError(DefaultErrorHandler.java:102)
+		at org.apache.jasper.compiler.ErrorDispatcher.javacError(ErrorDispatcher.java:214)
+		at org.apache.jasper.compiler.JDTCompiler.generateClass(JDTCompiler.java:513)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:402)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:372)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:356)
+		at org.apache.jasper.JspCompilationContext.compile(JspCompilationContext.java:603)
+		at org.apache.jasper.servlet.JspServletWrapper.service(JspServletWrapper.java:396)
+		at org.apache.jasper.servlet.JspServlet.serviceJspFile(JspServlet.java:380)
+		at org.apache.jasper.servlet.JspServlet.service(JspServlet.java:328)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:205)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:673)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:340)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1744)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61)
+		at java.base/java.lang.Thread.run(Thread.java:1589)
+01-Nov-2023 01:10:50.605 SEVERE [http-nio-8080-exec-21] org.apache.catalina.core.StandardWrapperValve.invoke Servlet.service() for servlet [jsp] in context with path [/projectLogin] threw exception [Unable to compile class for JSP: 
+
+An error occurred at line: [38] in the jsp file: [/index.jsp]
+Syntax error, insert ") Statement" to complete IfStatement
+35:             Password: <%=userPassword %><br>
+36:             Login pada waktu:<%=waktu.format(saatIni)%> tanggal:<%=tanggal.format(saatIni)%><br>
+37:         </div>
+38:         <% }else if (userLogin.equals("")&&(cookies!=null)&&(cookies.length>0){ %>
+39:         <form action="validasi.jsp" method="post">
+40:             <table align="center">
+41:                 <tr>
+
+
+An error occurred at line: [59] in the jsp file: [/index.jsp]
+Syntax error on token "else", delete this token
+56:                 </tr>
+57:             </table>
+58:         </form>
+59:         <%} else{%>
+60:         <h2>ANDA GAGAL LOGIN</h2>
+61:         <% 
+62:             if ((cookies!=null)&&(cookies.length>0)){
+
+
+Stacktrace:] with root cause
+	org.apache.jasper.JasperException: Unable to compile class for JSP: 
+
+An error occurred at line: [38] in the jsp file: [/index.jsp]
+Syntax error, insert ") Statement" to complete IfStatement
+35:             Password: <%=userPassword %><br>
+36:             Login pada waktu:<%=waktu.format(saatIni)%> tanggal:<%=tanggal.format(saatIni)%><br>
+37:         </div>
+38:         <% }else if (userLogin.equals("")&&(cookies!=null)&&(cookies.length>0){ %>
+39:         <form action="validasi.jsp" method="post">
+40:             <table align="center">
+41:                 <tr>
+
+
+An error occurred at line: [59] in the jsp file: [/index.jsp]
+Syntax error on token "else", delete this token
+56:                 </tr>
+57:             </table>
+58:         </form>
+59:         <%} else{%>
+60:         <h2>ANDA GAGAL LOGIN</h2>
+61:         <% 
+62:             if ((cookies!=null)&&(cookies.length>0)){
+
+
+Stacktrace:
+		at org.apache.jasper.compiler.DefaultErrorHandler.javacError(DefaultErrorHandler.java:102)
+		at org.apache.jasper.compiler.ErrorDispatcher.javacError(ErrorDispatcher.java:214)
+		at org.apache.jasper.compiler.JDTCompiler.generateClass(JDTCompiler.java:513)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:402)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:372)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:356)
+		at org.apache.jasper.JspCompilationContext.compile(JspCompilationContext.java:603)
+		at org.apache.jasper.servlet.JspServletWrapper.service(JspServletWrapper.java:396)
+		at org.apache.jasper.servlet.JspServlet.serviceJspFile(JspServlet.java:380)
+		at org.apache.jasper.servlet.JspServlet.service(JspServlet.java:328)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:205)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:673)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:340)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1744)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61)
+		at java.base/java.lang.Thread.run(Thread.java:1589)
+01-Nov-2023 01:12:08.517 SEVERE [http-nio-8080-exec-23] org.apache.catalina.core.StandardWrapperValve.invoke Servlet.service() for servlet [jsp] in context with path [/projectLogin] threw exception [Unable to compile class for JSP: 
+
+An error occurred at line: [38] in the jsp file: [/index.jsp]
+Syntax error, insert ") Statement" to complete IfStatement
+35:             Password: <%=userPassword %><br>
+36:             Login pada waktu:<%=waktu.format(saatIni)%> tanggal:<%=tanggal.format(saatIni)%><br>
+37:         </div>
+38:         <% }else if (userLogin.equals(""){ %>
+39:         <form action="validasi.jsp" method="post">
+40:             <table align="center">
+41:                 <tr>
+
+
+An error occurred at line: [59] in the jsp file: [/index.jsp]
+Syntax error on token "else", delete this token
+56:                 </tr>
+57:             </table>
+58:         </form>
+59:         <%} else{%>
+60:         <h2>ANDA GAGAL LOGIN</h2>
+61:         <% 
+62:             if ((cookies!=null)&&(cookies.length>0)){
+
+
+Stacktrace:] with root cause
+	org.apache.jasper.JasperException: Unable to compile class for JSP: 
+
+An error occurred at line: [38] in the jsp file: [/index.jsp]
+Syntax error, insert ") Statement" to complete IfStatement
+35:             Password: <%=userPassword %><br>
+36:             Login pada waktu:<%=waktu.format(saatIni)%> tanggal:<%=tanggal.format(saatIni)%><br>
+37:         </div>
+38:         <% }else if (userLogin.equals(""){ %>
+39:         <form action="validasi.jsp" method="post">
+40:             <table align="center">
+41:                 <tr>
+
+
+An error occurred at line: [59] in the jsp file: [/index.jsp]
+Syntax error on token "else", delete this token
+56:                 </tr>
+57:             </table>
+58:         </form>
+59:         <%} else{%>
+60:         <h2>ANDA GAGAL LOGIN</h2>
+61:         <% 
+62:             if ((cookies!=null)&&(cookies.length>0)){
+
+
+Stacktrace:
+		at org.apache.jasper.compiler.DefaultErrorHandler.javacError(DefaultErrorHandler.java:102)
+		at org.apache.jasper.compiler.ErrorDispatcher.javacError(ErrorDispatcher.java:214)
+		at org.apache.jasper.compiler.JDTCompiler.generateClass(JDTCompiler.java:513)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:402)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:372)
+		at org.apache.jasper.compiler.Compiler.compile(Compiler.java:356)
+		at org.apache.jasper.JspCompilationContext.compile(JspCompilationContext.java:603)
+		at org.apache.jasper.servlet.JspServletWrapper.service(JspServletWrapper.java:396)
+		at org.apache.jasper.servlet.JspServlet.serviceJspFile(JspServlet.java:380)
+		at org.apache.jasper.servlet.JspServlet.service(JspServlet.java:328)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:205)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:673)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:340)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1744)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61)
+		at java.base/java.lang.Thread.run(Thread.java:1589)
+01-Nov-2023 01:19:14.767 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextDestroyed()
+01-Nov-2023 01:19:14.767 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextDestroyed()
+01-Nov-2023 05:15:07.313 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextInitialized()
+01-Nov-2023 05:15:07.313 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextInitialized()
+01-Nov-2023 05:15:07.313 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: attributeAdded('StockTicker', 'async.Stockticker@63c5efee')
+01-Nov-2023 05:20:13.963 SEVERE [http-nio-8080-exec-2] org.apache.catalina.core.StandardWrapperValve.invoke Servlet.service() for servlet [jsp] in context with path [/projectLogin] threw exception [An exception occurred processing [/index.jsp] at line [60]
+
+57:             </table>
+58:         </form>
+59:         <%
+60:             if (cookies.length==2){
+61:         %>        
+62:             <font color="red"><p align="center">User ID dan Password yang anda masukkan salah</p></font>
+63:         <%    
+
+
+Stacktrace:] with root cause
+	java.lang.NullPointerException: Cannot read the array length because "cookies" is null
+		at org.apache.jsp.index_jsp._jspService(index_jsp.java:189)
+		at org.apache.jasper.runtime.HttpJspBase.service(HttpJspBase.java:70)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+		at org.apache.jasper.servlet.JspServletWrapper.service(JspServletWrapper.java:456)
+		at org.apache.jasper.servlet.JspServlet.serviceJspFile(JspServlet.java:380)
+		at org.apache.jasper.servlet.JspServlet.service(JspServlet.java:328)
+		at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:205)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:673)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:340)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1744)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61)
+		at java.base/java.lang.Thread.run(Thread.java:1589)
+01-Nov-2023 05:28:23.212 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextDestroyed()
+01-Nov-2023 05:28:23.212 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextDestroyed()
+01-Nov-2023 10:09:18.373 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextInitialized()
+01-Nov-2023 10:09:18.373 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextInitialized()
+01-Nov-2023 10:09:18.376 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: attributeAdded('StockTicker', 'async.Stockticker@2c9399a4')
+01-Nov-2023 10:37:15.329 INFO [main] org.apache.catalina.core.ApplicationContext.log SessionListener: contextDestroyed()
+01-Nov-2023 10:37:15.329 INFO [main] org.apache.catalina.core.ApplicationContext.log ContextListener: contextDestroyed()

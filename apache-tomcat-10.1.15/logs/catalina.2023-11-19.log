@@ -1,0 +1,68 @@
+19-Nov-2023 13:06:32.126 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.15
+19-Nov-2023 13:06:32.135 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Oct 11 2023 23:38:40 UTC
+19-Nov-2023 13:06:32.135 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.15.0
+19-Nov-2023 13:06:32.135 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+19-Nov-2023 13:06:32.135 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+19-Nov-2023 13:06:32.136 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+19-Nov-2023 13:06:32.136 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-19
+19-Nov-2023 13:06:32.136 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           19.0.2+7-44
+19-Nov-2023 13:06:32.136 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+19-Nov-2023 13:06:32.136 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Java\apache-tomcat-10.1.15
+19-Nov-2023 13:06:32.136 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Java\apache-tomcat-10.1.15
+19-Nov-2023 13:06:32.157 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Java\apache-tomcat-10.1.15\conf\logging.properties
+19-Nov-2023 13:06:32.158 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+19-Nov-2023 13:06:32.158 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+19-Nov-2023 13:06:32.158 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+19-Nov-2023 13:06:32.158 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+19-Nov-2023 13:06:32.158 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+19-Nov-2023 13:06:32.158 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+19-Nov-2023 13:06:32.158 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+19-Nov-2023 13:06:32.158 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+19-Nov-2023 13:06:32.158 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Java\apache-tomcat-10.1.15
+19-Nov-2023 13:06:32.159 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Java\apache-tomcat-10.1.15
+19-Nov-2023 13:06:32.159 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Java\apache-tomcat-10.1.15\temp
+19-Nov-2023 13:06:32.208 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent Loaded Apache Tomcat Native library [2.0.6] using APR version [1.7.4].
+19-Nov-2023 13:06:32.218 INFO [main] org.apache.catalina.core.AprLifecycleListener.initializeSSL OpenSSL successfully initialized [OpenSSL 3.0.11 19 Sep 2023]
+19-Nov-2023 13:06:33.443 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+19-Nov-2023 13:06:33.513 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [1741] milliseconds
+19-Nov-2023 13:06:33.657 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+19-Nov-2023 13:06:33.657 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.15]
+19-Nov-2023 13:06:33.677 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deploying deployment descriptor [C:\Java\apache-tomcat-10.1.15\conf\Catalina\localhost\AplikasiAdministrasiNilaiWeb.xml]
+19-Nov-2023 13:06:33.727 WARNING [main] org.apache.catalina.startup.HostConfig.deployDescriptor The path attribute with value [/AplikasiAdministrasiNilaiWeb] in deployment descriptor [C:\Java\apache-tomcat-10.1.15\conf\Catalina\localhost\AplikasiAdministrasiNilaiWeb.xml] has been ignored
+19-Nov-2023 13:06:37.564 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+19-Nov-2023 13:06:37.764 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [C:\Java\apache-tomcat-10.1.15\conf\Catalina\localhost\AplikasiAdministrasiNilaiWeb.xml] has finished in [4,086] ms
+19-Nov-2023 13:06:37.764 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deploying deployment descriptor [C:\Java\apache-tomcat-10.1.15\conf\Catalina\localhost\projectHitungLuas.xml]
+19-Nov-2023 13:06:37.771 WARNING [main] org.apache.catalina.startup.HostConfig.deployDescriptor The path attribute with value [/projectHitungLuas] in deployment descriptor [C:\Java\apache-tomcat-10.1.15\conf\Catalina\localhost\projectHitungLuas.xml] has been ignored
+19-Nov-2023 13:06:37.882 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [C:\Java\apache-tomcat-10.1.15\conf\Catalina\localhost\projectHitungLuas.xml] has finished in [117] ms
+19-Nov-2023 13:06:37.883 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deploying deployment descriptor [C:\Java\apache-tomcat-10.1.15\conf\Catalina\localhost\projectLogin.xml]
+19-Nov-2023 13:06:37.886 WARNING [main] org.apache.catalina.startup.HostConfig.deployDescriptor The path attribute with value [/projectLogin] in deployment descriptor [C:\Java\apache-tomcat-10.1.15\conf\Catalina\localhost\projectLogin.xml] has been ignored
+19-Nov-2023 13:06:37.985 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [C:\Java\apache-tomcat-10.1.15\conf\Catalina\localhost\projectLogin.xml] has finished in [102] ms
+19-Nov-2023 13:06:37.986 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Java\apache-tomcat-10.1.15\webapps\docs]
+19-Nov-2023 13:06:38.083 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Java\apache-tomcat-10.1.15\webapps\docs] has finished in [92] ms
+19-Nov-2023 13:06:38.086 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Java\apache-tomcat-10.1.15\webapps\examples]
+19-Nov-2023 13:06:40.530 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Java\apache-tomcat-10.1.15\webapps\examples] has finished in [2,445] ms
+19-Nov-2023 13:06:40.532 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Java\apache-tomcat-10.1.15\webapps\host-manager]
+19-Nov-2023 13:06:40.726 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Java\apache-tomcat-10.1.15\webapps\host-manager] has finished in [196] ms
+19-Nov-2023 13:06:40.727 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Java\apache-tomcat-10.1.15\webapps\manager]
+19-Nov-2023 13:06:40.918 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Java\apache-tomcat-10.1.15\webapps\manager] has finished in [191] ms
+19-Nov-2023 13:06:40.922 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Java\apache-tomcat-10.1.15\webapps\ROOT]
+19-Nov-2023 13:06:41.032 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Java\apache-tomcat-10.1.15\webapps\ROOT] has finished in [108] ms
+19-Nov-2023 13:06:41.061 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+19-Nov-2023 13:06:41.345 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [7827] milliseconds
+19-Nov-2023 13:08:13.790 INFO [main] org.apache.catalina.core.StandardServer.await A valid shutdown command was received via the shutdown port. Stopping the Server instance.
+19-Nov-2023 13:08:13.790 INFO [main] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8080"]
+19-Nov-2023 13:08:13.811 INFO [main] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+19-Nov-2023 13:08:13.832 WARNING [main] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesJdbc The web application [AplikasiAdministrasiNilaiWeb] registered the JDBC driver [com.mysql.cj.jdbc.Driver] but failed to unregister it when the web application was stopped. To prevent a memory leak, the JDBC Driver has been forcibly unregistered.
+19-Nov-2023 13:08:13.833 WARNING [main] org.apache.catalina.loader.WebappClassLoaderBase.clearReferencesThreads The web application [AplikasiAdministrasiNilaiWeb] appears to have started a thread named [mysql-cj-abandoned-connection-cleanup] but has failed to stop it. This is very likely to create a memory leak. Stack trace of thread:
+ java.base/jdk.internal.misc.Unsafe.park(Native Method)
+ java.base/java.util.concurrent.locks.LockSupport.parkNanos(LockSupport.java:269)
+ java.base/java.util.concurrent.locks.AbstractQueuedSynchronizer$ConditionObject.await(AbstractQueuedSynchronizer.java:1759)
+ java.base/java.lang.ref.ReferenceQueue.await(ReferenceQueue.java:71)
+ java.base/java.lang.ref.ReferenceQueue.remove0(ReferenceQueue.java:143)
+ java.base/java.lang.ref.ReferenceQueue.remove(ReferenceQueue.java:218)
+ com.mysql.cj.jdbc.AbandonedConnectionCleanupThread.run(AbandonedConnectionCleanupThread.java:91)
+ java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+ java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+ java.base/java.lang.Thread.run(Thread.java:1589)
+19-Nov-2023 13:08:13.866 INFO [main] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8080"]
+19-Nov-2023 13:08:13.882 INFO [main] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8080"]

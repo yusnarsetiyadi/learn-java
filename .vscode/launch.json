@@ -1,0 +1,203 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "fisrt",
+            "request": "launch",
+            "mainClass": "fisrt",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "first",
+            "request": "launch",
+            "mainClass": "first",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "InputProgram",
+            "request": "launch",
+            "mainClass": "InputProgram",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "formData",
+            "request": "launch",
+            "mainClass": "inputdataYusnarSetiyadi.formData",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "formData",
+            "request": "launch",
+            "mainClass": "inputdata.formData",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "MainForm",
+            "request": "launch",
+            "mainClass": "MainForm",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "apkInputDataYusnar",
+            "request": "launch",
+            "mainClass": "apkInputDataYusnar",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "Bulan",
+            "request": "launch",
+            "mainClass": "UAS_Pemrograman1.Bulan",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "Penjualan",
+            "request": "launch",
+            "mainClass": "UAS_Pemrograman1.Penjualan",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "Biodata",
+            "request": "launch",
+            "mainClass": "UAS_Pemrograman1.Biodata",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "Biodatamahasiswa",
+            "request": "launch",
+            "mainClass": "Biodatamahasiswa",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "casting",
+            "request": "launch",
+            "mainClass": "latihanJava.casting",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "operatorString",
+            "request": "launch",
+            "mainClass": "latihanJava.operatorString",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "conditionalOperator",
+            "request": "launch",
+            "mainClass": "latihanJava.conditionalOperator",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "testNOT",
+            "request": "launch",
+            "mainClass": "latihanJava.testNOT",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "testXOR",
+            "request": "launch",
+            "mainClass": "latihanJava.testXOR",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "testOR",
+            "request": "launch",
+            "mainClass": "latihanJava.testOR",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "testAND",
+            "request": "launch",
+            "mainClass": "latihanJava.testAND",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "relasiDemo",
+            "request": "launch",
+            "mainClass": "latihanJava.relasiDemo",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "demoAritmatika",
+            "request": "launch",
+            "mainClass": "latihanJava.demoAritmatika",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "variableSamples",
+            "request": "launch",
+            "mainClass": "latihanJava.variableSamples",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "literalChar",
+            "request": "launch",
+            "mainClass": "latihanJava.literalChar",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "soal2",
+            "request": "launch",
+            "mainClass": "contohSoalUts.soal2",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "soal1",
+            "request": "launch",
+            "mainClass": "contohSoalUts.soal1",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "soal3",
+            "request": "launch",
+            "mainClass": "soal3",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "soal2",
+            "request": "launch",
+            "mainClass": "soal2",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "soal1",
+            "request": "launch",
+            "mainClass": "soal1",
+            "projectName": "Java_3df404fa"
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        }
+    ]
+}
